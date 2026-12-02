@@ -1,0 +1,36 @@
+product_group,barcode,brand,product_name,category,batch_no,mfg_date,exp_date,how_read,notes
+1,8906087779032,Mamaearth,Rice Dewy Bright Face Wash 100 ml,cosmetics,,,,read_by_eye,Pack text: Mamaearth; same 8906087 prefix as Derma Co (same company)
+2,8906120589161,Pilgrim,Advanced Hair Growth Serum 30 ml,cosmetics,,,,machine_decoded,From a 30 ml listing image
+2,8906120581509,Pilgrim,Advanced Hair Growth Serum (variant to confirm),cosmetics,,,,machine_decoded,Size/variant not clear from photo
+3,8906005274151,Cetaphil,Moisturising Cream 80 g,cosmetics,,,,machine_decoded,From an 80 g listing image
+3,8906005275196,Cetaphil,Moisturising Cream 453 g jar,cosmetics,,,,machine_decoded,Jar photo shows 453 g
+3,8906005274052,Cetaphil,Moisturising Cream (variant to confirm),cosmetics,,,,machine_decoded,Back of pack
+3,8904506600004,Cetaphil,Moisturising product (variant to confirm),cosmetics,,,,machine_decoded,Seen in 2 photos
+3,8904506600080,Cetaphil,Moisturising Lotion (variant to confirm),cosmetics,,,,machine_decoded,Lotion bottle photo
+4,8909106061798,Simple,Refreshing Facial Wash,cosmetics,,,,machine_decoded,Barcode photo next to ingredients
+4,8909106061781,Simple,Refreshing Facial Wash (size to confirm),cosmetics,,,,machine_decoded,Same HUL prefix
+4,8909106054165,Simple,Refreshing Facial Wash (size to confirm),cosmetics,,,,machine_decoded,Same HUL prefix
+4,8909106088023,Simple,Refreshing Facial Wash / Hydrating Light Moisturiser,cosmetics,,,,read_by_eye,Shared ingredient sheet
+4,8901030979439,Simple,Refreshing Facial Wash (variant to confirm),cosmetics,,,,machine_decoded,HUL pack text
+4,5011451103870,Simple,Refreshing Facial Wash (UK pack),cosmetics,,,,machine_decoded,UK version of the pack
+4,5011451103863,Simple,Refreshing Facial Wash (UK pack),cosmetics,,,,machine_decoded,UK version of the pack
+5,8906087775645,The Derma Co,Face Serum 30 ml (variant to confirm),cosmetics,,,,machine_decoded,Manufacturer: Alaina Healthcare
+5,8904417311495,The Derma Co,Face Serum (variant to confirm),cosmetics,,,,machine_decoded,Seen in 2 photos
+5,8904417318180,The Derma Co,Face Serum (variant to confirm),cosmetics,,,,machine_decoded,Same photo as above
+5,8904362513425,The Derma Co,Face Serum carton (variant to confirm),cosmetics,,,,machine_decoded,Carton with QR code
+6,4005900138842,Nivea,Nourishing Body Milk (size to confirm),cosmetics,,,,machine_decoded,Beiersdorf prefix
+6,4005808198900,Nivea,Nourishing Body Milk (size to confirm),cosmetics,,,,machine_decoded,Beiersdorf prefix
+7,8909106035850,Dove,Hair care shampoo (variant to confirm),cosmetics,,,,machine_decoded,Barcode next to ingredients
+7,8909106037496,Dove,Hair care shampoo (variant to confirm),cosmetics,,,,machine_decoded,Barcode photo
+7,8712561488297,Dove,Shampoo & conditioner (EU pack),cosmetics,,,,machine_decoded,Bottle photo
+7,8901030715075,Dove,"Beauty bathing bar, value pack of 3",cosmetics,,,,machine_decoded,Soap pack photo
+8,8906147701706,Dot & Key,Blueberry Hydrate Barrier Repair Sunscreen SPF 50+ 50 g,cosmetics,,,,machine_decoded,Seen in 2 photos
+8,8906147702963,Dot & Key,Blueberry Hydrate Barrier Repair Sunscreen (size to confirm),cosmetics,,,,machine_decoded,Ingredient list + barcode
+8,8906147700273,Dot & Key,Blueberry Hydrate Barrier Repair Sunscreen (size to confirm),cosmetics,,,,machine_decoded,Pack photo
+9,761373009174,Ghar Soaps,Magic Bathing Bar 200 g (2 x 100 g),cosmetics,,,,machine_decoded,Printed batch text looked like BGMB260140 - verify on pack
+9,761373009167,Ghar Soaps,Magic Soap (variant to confirm),cosmetics,,,,machine_decoded,
+9,761373009181,Ghar Soaps,Magic Soap (variant to confirm),cosmetics,,,,machine_decoded,Seen in 2 photos
+9,761373009136,Ghar Soaps,Magic Soap (variant to confirm),cosmetics,,,,machine_decoded,
+9,761373009372,Ghar Soaps,Magic Soap (variant to confirm),cosmetics,,,,machine_decoded,
+9,8929991738544,Ghar Soaps,Magic Soap (variant to confirm),cosmetics,,,,machine_decoded,Different barcode family
+9,8929991741728,Ghar Soaps,"Magic Soap (3 pieces, variant to confirm)",cosmetics,,,,read_by_eye,Different barcode family

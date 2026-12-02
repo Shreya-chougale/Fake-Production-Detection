@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pyzbar
+opencv-python
+numpy
+torch
+torchvision
+paddlepaddle>=3.0
+paddleocr>=3.0
+PyJWT
+python-dotenv

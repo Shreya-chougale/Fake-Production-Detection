@@ -1,0 +1,1057 @@
+split,class,product,file,original_file
+test,fake,Product1,fake_Product1_001.jpg,6e1812af-6163-4465-ab8d-df42aee489e6.webp
+test,fake,Product1,fake_Product1_002.jpg,75df1b2f-8a19-42f8-8b06-d66aa83e71e6.webp
+test,fake,Product1,fake_Product1_003.jpg,Screenshot 2026-11-27 194945.png
+test,fake,Product1,fake_Product1_004.jpg,Screenshot 2026-11-27 195356.png
+test,fake,Product1,fake_Product1_005.jpg,3f8168b3-e68c-4629-afab-0a0a8affefaf.webp
+test,fake,Product1,fake_Product1_006.jpg,898f3219-11f3-4851-8231-5265e4feb764.png
+test,fake,Product1,fake_Product1_007.jpg,Screenshot 2026-11-27 195816.png
+test,fake,Product2,fake_Product2_001.jpg,Screenshot 2026-11-27 215255.png
+test,fake,Product2,fake_Product2_002.jpg,267f1ffb-b0b5-4cf9-be5e-beb7695a0d5f.webp
+test,fake,Product2,fake_Product2_003.jpg,cd05d773-115f-4165-9897-57f55c88882d.webp
+test,fake,Product2,fake_Product2_004.jpg,f65191e7-983a-4fb8-acd6-79828637f7b3.webp
+test,fake,Product2,fake_Product2_005.jpg,Screenshot 2026-11-27 215318.png
+test,fake,Product2,fake_Product2_006.jpg,3ff6978e-0b5e-4a14-b035-20e295eb8020.webp
+test,fake,Product2,fake_Product2_007.jpg,Screenshot 2026-11-27 215423.png
+test,fake,Product3,fake_Product3_001.jpg,8844d1c2-51b3-4fef-9546-9a91ce4b6b4d.webp
+test,fake,Product3,fake_Product3_002.jpg,d9ba7f11-6593-4034-86fb-98cdc1b50c7e.webp
+test,fake,Product3,fake_Product3_003.jpg,3232f10c-7a4e-4c21-ad62-9439440b7f7a.webp
+test,fake,Product3,fake_Product3_004.jpg,32873848-83c9-4cbd-818e-c7f28ef18e19.webp
+test,fake,Product3,fake_Product3_005.jpg,126ca464-add4-4ab0-9eca-916ed6b53235.webp
+test,fake,Product3,fake_Product3_006.jpg,9d1b3b53-4e91-43c0-8735-0328f820c741.webp
+test,fake,Product3,fake_Product3_007.jpg,ab0a918d-9fc6-4c28-93f4-fc680aab22f8.webp
+test,fake,Product4,fake_Product4_001.jpg,WhatsApp Image 2026-11-23 at 2.15.18 PM 2.jpeg
+test,fake,Product4,fake_Product4_002.jpg,img106_fake_mfg_date.jpg
+test,fake,Product4,fake_Product4_003.jpg,img009_logo_mismatch.jpg
+test,fake,Product4,fake_Product4_004.jpg,WhatsApp Image 2026-11-23 at 2.15.17 PM 1.jpeg
+test,fake,Product4,fake_Product4_005.jpg,WhatsApp Image 2026-11-23 at 2.15.20 PM.jpeg
+test,fake,Product4,fake_Product4_006.jpg,img066_logo_mismatch.jpg
+test,fake,Product4,fake_Product4_007.jpg,WhatsApp Image 2026-11-23 at 2.14.45 PM.jpeg
+test,fake,Product5,fake_Product5_001.jpg,Screenshot 2026-11-28 113957.png
+test,fake,Product5,fake_Product5_002.jpg,Screenshot 2026-11-28 115611.png
+test,fake,Product5,fake_Product5_003.jpg,WhatsApp Image 2026-11-23 at 2.15.36 PM.jpeg
+test,fake,Product5,fake_Product5_004.jpg,Screenshot 2026-11-28 114028.png
+test,fake,Product5,fake_Product5_005.jpg,Screenshot 2026-11-28 115250.png
+test,fake,Product5,fake_Product5_006.jpg,Screenshot 2026-11-28 115307.png
+test,fake,Product5,fake_Product5_007.jpg,Screenshot 2026-11-28 115324.png
+test,fake,Product6,fake_Product6_001.jpg,405df6a0-029a-4b7c-ac94-4a5390dd053e.webp
+test,fake,Product6,fake_Product6_002.jpg,a4d49332-652d-4334-a43a-06b80963b9f3.webp
+test,fake,Product6,fake_Product6_003.jpg,as.jpeg
+test,fake,Product6,fake_Product6_004.jpg,baffeae3-e18b-40b2-9bba-3053763ef228.webp
+test,fake,Product6,fake_Product6_005.jpg,WhatsApp Image 2026-11-23 at 3.29.49 PM.jpeg
+test,fake,Product6,fake_Product6_006.jpg,568.jpeg
+test,fake,Product6,fake_Product6_007.jpg,9d4abbdb-fd9b-49b1-8bdb-7705826d5f3c.webp
+test,fake,Product7,fake_Product7_001.jpg,WhatsApp Image 2026-11-27 at 2.30.27 PM.jpeg
+test,fake,Product7,fake_Product7_002.jpg,WhatsApp Image 2026-11-27 at 2.30.23 PM (1).jpeg
+test,fake,Product7,fake_Product7_003.jpg,WhatsApp Image 2026-11-27 at 2.30.20 PM.jpeg
+test,fake,Product7,fake_Product7_004.jpg,6956ff82-dc19-44db-9ce6-2ecb3f0b5b6e.webp
+test,fake,Product7,fake_Product7_005.jpg,776bc24f-be1b-4964-9639-961b121305f0.webp
+test,fake,Product7,fake_Product7_006.jpg,c12243d7-ce04-4d9d-8888-bdf20030631b.webp
+test,fake,Product7,fake_Product7_007.jpg,WhatsApp Image 2026-11-27 at 2.30.26 PM.jpeg
+test,fake,Product8,fake_Product8_001.jpg,45a2a8cf-abbe-449c-bc7d-a46b7d9dd56d.webp
+test,fake,Product8,fake_Product8_002.jpg,5d315c0a-db5f-4b68-b849-f5b780768c66.webp
+test,fake,Product8,fake_Product8_003.jpg,WhatsApp Image 2026-11-27 at 12.40.17 PM.jpeg
+test,fake,Product8,fake_Product8_004.jpg,a1c94691-fbc5-401f-a918-641263e6a3e5.webp
+test,fake,Product8,fake_Product8_005.jpg,WhatsApp Image 2026-11-27 at 12.40.20 PM (2).jpeg
+test,fake,Product8,fake_Product8_006.jpg,a1160b05-7ba9-4785-a48a-4203092c8118.webp
+test,fake,Product8,fake_Product8_007.jpg,WhatsApp Image 2026-11-27 at 12.40.19 PM (1).jpeg
+test,fake,Product9,fake_Product9_001.jpg,WhatsApp Image 2026-11-23 at 3.21.42 PM (3).jpeg
+test,fake,Product9,fake_Product9_002.jpg,Screenshot 2026-11-28 103046.png
+test,fake,Product9,fake_Product9_003.jpg,WhatsApp Image 2026-11-23 at 3.21.49 PM.jpeg
+test,fake,Product9,fake_Product9_004.jpg,Screenshot 2026-11-28 102943.png
+test,fake,Product9,fake_Product9_005.jpg,WhatsApp Image 2026-11-23 at 3.21.36 PM (2).jpeg
+test,fake,Product9,fake_Product9_006.jpg,WhatsApp Image 2026-11-23 at 3.21.42 PM.jpeg
+test,fake,Product9,fake_Product9_007.jpg,WhatsApp Image 2026-11-23 at 3.21.41 PM.jpeg
+test,genuine,Product1,genuine_Product1_001.jpg,genuine_P1_026.jpg
+test,genuine,Product1,genuine_Product1_002.jpg,genuine_P1_003.jpg
+test,genuine,Product1,genuine_Product1_003.jpg,genuine_P1_055.webp
+test,genuine,Product1,genuine_Product1_004.jpg,genuine_P1_019.webp
+test,genuine,Product1,genuine_Product1_005.jpg,genuine_P1_043.jpg
+test,genuine,Product1,genuine_Product1_006.jpg,genuine_P1_053.webp
+test,genuine,Product1,genuine_Product1_007.jpg,genuine_P1_005.jpg
+test,genuine,Product2,genuine_Product2_001.jpg,genuine_P2_034.webp
+test,genuine,Product2,genuine_Product2_002.jpg,genuine_P2_041.webp
+test,genuine,Product2,genuine_Product2_003.jpg,genuine_P2_020.jpg
+test,genuine,Product2,genuine_Product2_004.jpg,genuine_P2_043.jpg
+test,genuine,Product2,genuine_Product2_005.jpg,genuine_P2_028.jpg
+test,genuine,Product2,genuine_Product2_006.jpg,genuine_P2_003.jpg
+test,genuine,Product2,genuine_Product2_007.jpg,genuine_P2_060.jpeg
+test,genuine,Product3,genuine_Product3_001.jpg,genuine_P3_023.jpg
+test,genuine,Product3,genuine_Product3_002.jpg,genuine_P3_049.jpg
+test,genuine,Product3,genuine_Product3_003.jpg,genuine_P3_022.jpg
+test,genuine,Product3,genuine_Product3_004.jpg,genuine_P3_046.jpg
+test,genuine,Product3,genuine_Product3_005.jpg,genuine_P3_040.avif
+test,genuine,Product3,genuine_Product3_006.jpg,genuine_P3_054.jpg
+test,genuine,Product3,genuine_Product3_007.jpg,genuine_P3_025.jpg
+test,genuine,Product4,genuine_Product4_001.jpg,genuine_P4_059.jpg
+test,genuine,Product4,genuine_Product4_002.jpg,genuine_P4_018.jpg
+test,genuine,Product4,genuine_Product4_003.jpg,genuine_P4_051.jpg
+test,genuine,Product4,genuine_Product4_004.jpg,genuine_P4_016.jpg
+test,genuine,Product4,genuine_Product4_005.jpg,genuine_P4_009.jpg
+test,genuine,Product4,genuine_Product4_006.jpg,genuine_P4_031.jpg
+test,genuine,Product4,genuine_Product4_007.jpg,genuine_P4_030.jpg
+test,genuine,Product5,genuine_Product5_001.jpg,genuine_P5_026.jpg
+test,genuine,Product5,genuine_Product5_002.jpg,genuine_P5_021.jpg
+test,genuine,Product5,genuine_Product5_003.jpg,genuine_P5_025.jpg
+test,genuine,Product5,genuine_Product5_004.jpg,genuine_P5_023.jpg
+test,genuine,Product5,genuine_Product5_005.jpg,genuine_P5_059.jpg
+test,genuine,Product5,genuine_Product5_006.jpg,genuine_P5_060.jpg
+test,genuine,Product5,genuine_Product5_007.jpg,genuine_P5_006.jpg
+test,genuine,Product6,genuine_Product6_001.jpg,genuine_P6_055.jpg
+test,genuine,Product6,genuine_Product6_002.jpg,genuine_P6_005.jpg
+test,genuine,Product6,genuine_Product6_003.jpg,genuine_P6_041.jpg
+test,genuine,Product6,genuine_Product6_004.jpg,genuine_P6_028.jpg
+test,genuine,Product6,genuine_Product6_005.jpg,genuine_P6_014.jpg
+test,genuine,Product6,genuine_Product6_006.jpg,genuine_P6_037.jpg
+test,genuine,Product6,genuine_Product6_007.jpg,genuine_P6_032.jpg
+test,genuine,Product7,genuine_Product7_001.jpg,genuine_P7_014.jpg
+test,genuine,Product7,genuine_Product7_002.jpg,genuine_P7_035.jpg
+test,genuine,Product7,genuine_Product7_003.jpg,genuine_P7_038.jpg
+test,genuine,Product7,genuine_Product7_004.jpg,genuine_P7_046.jpg
+test,genuine,Product7,genuine_Product7_005.jpg,genuine_P7_025.jpg
+test,genuine,Product7,genuine_Product7_006.jpg,genuine_P7_016.jpg
+test,genuine,Product7,genuine_Product7_007.jpg,genuine_P7_039.jpg
+test,genuine,Product8,genuine_Product8_001.jpg,genuine_P8_035.webp
+test,genuine,Product8,genuine_Product8_002.jpg,genuine_P8_059.jpg
+test,genuine,Product8,genuine_Product8_003.jpg,genuine_P8_014.jpg
+test,genuine,Product8,genuine_Product8_004.jpg,genuine_P8_060.jpg
+test,genuine,Product8,genuine_Product8_005.jpg,genuine_P8_043.jpg
+test,genuine,Product8,genuine_Product8_006.jpg,genuine_P8_011.avif
+test,genuine,Product8,genuine_Product8_007.jpg,genuine_P8_015.webp
+test,genuine,Product9,genuine_Product9_001.jpg,genuine_P9_049.jpg
+test,genuine,Product9,genuine_Product9_002.jpg,genuine_P9_052.jpg
+test,genuine,Product9,genuine_Product9_003.jpg,genuine_P9_036.jpg
+test,genuine,Product9,genuine_Product9_004.jpg,genuine_P9_045.jpg
+test,genuine,Product9,genuine_Product9_005.jpg,genuine_P9_044.jpg
+test,genuine,Product9,genuine_Product9_006.jpg,genuine_P9_017.jpg
+test,genuine,Product9,genuine_Product9_007.jpg,genuine_P9_025.jpg
+train,fake,Product1,fake_Product1_001.jpg,Screenshot 2026-11-27 194758.png
+train,fake,Product1,fake_Product1_002.jpg,download (3).png
+train,fake,Product1,fake_Product1_003.jpg,e4441d48-1e28-4cac-a0f3-7c67f3b5294c.webp
+train,fake,Product1,fake_Product1_004.jpg,dff1056c-4107-4c5c-862d-89aa51672c53.png
+train,fake,Product1,fake_Product1_005.jpg,Screenshot 2026-11-27 195702.png
+train,fake,Product1,fake_Product1_006.jpg,Screenshot 2026-11-27 195431.png
+train,fake,Product1,fake_Product1_007.jpg,WhatsApp Image 2026-11-27 at 6.30.04 PM.jpeg
+train,fake,Product1,fake_Product1_008.jpg,e3c2de0d-8d1d-47bd-a472-864dae39bf93.webp
+train,fake,Product1,fake_Product1_009.jpg,Screenshot 2026-11-27 195741.png
+train,fake,Product1,fake_Product1_010.jpg,a92386d7-faf2-4c38-9710-6aedcf51b616.png
+train,fake,Product1,fake_Product1_011.jpg,Screenshot 2026-11-27 194605.png
+train,fake,Product1,fake_Product1_012.jpg,0bb1806f-e08f-4283-b8fe-08ca066b5b3c.webp
+train,fake,Product1,fake_Product1_013.jpg,c6c5a6cc-64c1-48e8-9f5e-e5c434336846.png
+train,fake,Product1,fake_Product1_014.jpg,Screenshot 2026-11-27 195137.png
+train,fake,Product1,fake_Product1_015.jpg,551f60ec-30aa-4423-a0d7-feae5dc849b0.webp
+train,fake,Product1,fake_Product1_016.jpg,3dfe7c27-db9c-463d-b7ac-2942df27844c.webp
+train,fake,Product1,fake_Product1_017.jpg,Screenshot 2026-11-27 195644.png
+train,fake,Product1,fake_Product1_018.jpg,30951b73-0d26-4005-a2e1-4dca1cd46f70.png
+train,fake,Product1,fake_Product1_019.jpg,7a062405-4e47-46b5-98ff-0410210ac3c5.png
+train,fake,Product1,fake_Product1_020.jpg,Screenshot 2026-11-27 195624.png
+train,fake,Product1,fake_Product1_021.jpg,Screenshot 2026-11-27 194719.png
+train,fake,Product1,fake_Product1_022.jpg,0MTMKDyhkNJxJQ-w4TD_SuOHVKt47RH8XrFIFSNVGCvm_wRVdK-4QXV2ZGhZivrYMzwmYM6_bIHOFEMFf85mzBagfZFAMqnEX0Yr4SgtxKL_Tjq3-qOEVGq17y7qIodNwdWB_pfsgAB_PqFVuhdE8X0hAqIt5jJ1_RPkBCjVNUH75MkYek5H_XVHNrMxEkgB.jpg
+train,fake,Product1,fake_Product1_023.jpg,fb07c92e-f41c-476b-b5f4-710e8fbe3e0e.webp
+train,fake,Product1,fake_Product1_024.jpg,download.png
+train,fake,Product1,fake_Product1_025.jpg,fcceaef0-4a67-4722-be47-664a6308c7b6.webp
+train,fake,Product1,fake_Product1_026.jpg,Screenshot 2026-11-27 195757.png
+train,fake,Product1,fake_Product1_027.jpg,Screenshot 2026-11-27 195259.png
+train,fake,Product1,fake_Product1_028.jpg,WhatsApp Image 2026-11-27 at 6.30.05 PM.jpeg
+train,fake,Product1,fake_Product1_029.jpg,84860a57-6e1d-4aee-82cf-382757798cec.webp
+train,fake,Product1,fake_Product1_030.jpg,Screenshot 2026-11-27 195506.png
+train,fake,Product1,fake_Product1_031.jpg,0c0f37d5-5633-4e78-a3b6-368678ecb193.png
+train,fake,Product1,fake_Product1_032.jpg,Screenshot 2026-11-27 195539.png
+train,fake,Product1,fake_Product1_033.jpg,WhatsApp Image 2026-11-27 at 6.30.05 PM (1).jpeg
+train,fake,Product1,fake_Product1_034.jpg,download (1).png
+train,fake,Product1,fake_Product1_035.jpg,Screenshot 2026-11-27 195318.png
+train,fake,Product1,fake_Product1_036.jpg,Screenshot 2026-11-27 195158.png
+train,fake,Product1,fake_Product1_037.jpg,5rzkLFdbDSBScdb33IwVfjIL190Iu9YwKR7AOZe7ACNZZM8JmCbBGLvfvxzwjw30-YMCf2LHIxIr6v62qVTdnb0Pz0ChKvpHVlb9BW3iPxmJlo5cAgRwI6GBJ30V8Wi-ZbkOxhnRgNT-F1EaM9IgVKWrWJiQelU-4QQOx_Mb6c8.jpg
+train,fake,Product1,fake_Product1_038.jpg,Screenshot 2026-11-27 195040.png
+train,fake,Product1,fake_Product1_039.jpg,Screenshot 2026-11-27 195522.png
+train,fake,Product1,fake_Product1_040.jpg,5f1b207d-c614-4166-ae29-824996a83a0a.webp
+train,fake,Product1,fake_Product1_041.jpg,14b9a307-f632-4196-8360-747eb041d7d4.webp
+train,fake,Product1,fake_Product1_042.jpg,def4be33-a979-4483-a642-8fe85855c89b.webp
+train,fake,Product1,fake_Product1_043.jpg,Screenshot 2026-11-27 195339.png
+train,fake,Product2,fake_Product2_001.jpg,Screenshot 2026-11-27 215441.png
+train,fake,Product2,fake_Product2_002.jpg,6d57ea68-09bd-41c0-9ced-76945f1798ed.webp
+train,fake,Product2,fake_Product2_003.jpg,b199fc94-2128-486c-8683-389b66c52a93.png
+train,fake,Product2,fake_Product2_004.jpg,Screenshot 2026-11-27 215631.png
+train,fake,Product2,fake_Product2_005.jpg,b38138f0-6542-4e51-8012-8f06302439a7.webp
+train,fake,Product2,fake_Product2_006.jpg,48df8197-233d-48c6-9dc9-abc4ceb9749a.webp
+train,fake,Product2,fake_Product2_007.jpg,02e0a07a-f388-4ea9-8fde-6587f4939e24.webp
+train,fake,Product2,fake_Product2_008.jpg,Screenshot 2026-11-27 215406.png
+train,fake,Product2,fake_Product2_009.jpg,9a579778-81a0-42e4-bcd7-1e68425f8498.webp
+train,fake,Product2,fake_Product2_010.jpg,51a7ecd9-8605-4bb8-a084-2c620ba1c52f.webp
+train,fake,Product2,fake_Product2_011.jpg,Screenshot 2026-11-27 215235.png
+train,fake,Product2,fake_Product2_012.jpg,01f9497f-0d71-4a5e-80c7-2dc4a7e7cbb0.webp
+train,fake,Product2,fake_Product2_013.jpg,683cf1f9-5010-4bd4-b0a8-6580ca6c8cc3.webp
+train,fake,Product2,fake_Product2_014.jpg,0c95156e-b54c-47d8-987b-1dd4e2bd9e46.png
+train,fake,Product2,fake_Product2_015.jpg,3eebbcf5-6866-47c3-a6a4-ca6dba431bcd.webp
+train,fake,Product2,fake_Product2_016.jpg,e2862d3e-1ac3-43a5-888b-af33144a6f69.webp
+train,fake,Product2,fake_Product2_017.jpg,d3652f1d-e3e6-470f-91c9-432c46111cfe.png
+train,fake,Product2,fake_Product2_018.jpg,Screenshot 2026-11-27 215908.png
+train,fake,Product2,fake_Product2_019.jpg,48d9fa5b-c576-4829-bac3-4a7b543287b5.webp
+train,fake,Product2,fake_Product2_020.jpg,Screenshot 2026-11-27 215809.png
+train,fake,Product2,fake_Product2_021.jpg,378fec95-544c-42ba-a5b8-0716faa3febc.webp
+train,fake,Product2,fake_Product2_022.jpg,bc824ff3-848d-413d-8e51-5c9d82210c11.webp
+train,fake,Product2,fake_Product2_023.jpg,9786a7bc-fca0-40e8-a511-5e35a24ef7ce.webp
+train,fake,Product2,fake_Product2_024.jpg,4510100a-a1a3-4f20-891a-8cf74f64c3c5.png
+train,fake,Product2,fake_Product2_025.jpg,d343fbaf-be0e-499e-b638-ccb493b57468.webp
+train,fake,Product2,fake_Product2_026.jpg,Screenshot 2026-11-27 215736.png
+train,fake,Product2,fake_Product2_027.jpg,d26f9015-5cf9-4b49-9416-359722b42a4f.webp
+train,fake,Product2,fake_Product2_028.jpg,d3a3764b-268b-4d41-a9a0-1189af86cb12.webp
+train,fake,Product2,fake_Product2_029.jpg,a3df3192-5082-47f9-8fb9-4cfc9ef2cff4.webp
+train,fake,Product2,fake_Product2_030.jpg,be722ca5-35b3-4159-ac4f-a4be98030297.webp
+train,fake,Product2,fake_Product2_031.jpg,bf7b5861-9fc0-4c9d-8523-9fbc400f55c0.webp
+train,fake,Product2,fake_Product2_032.jpg,Screenshot 2026-11-27 215614.png
+train,fake,Product2,fake_Product2_033.jpg,4430826b-03b5-4e9b-8311-e0983afaad76.webp
+train,fake,Product2,fake_Product2_034.jpg,Screenshot 2026-11-27 145040.png
+train,fake,Product2,fake_Product2_035.jpg,595efbdf-d082-43f7-90fb-980d78e8c825.webp
+train,fake,Product2,fake_Product2_036.jpg,Screenshot 2026-11-27 215517.png
+train,fake,Product2,fake_Product2_037.jpg,d5de0468-bfec-4eb0-b1c8-4ad80ce4e8d0.png
+train,fake,Product2,fake_Product2_038.jpg,a599900a-9436-431d-beb5-3868c4f7863a.webp
+train,fake,Product2,fake_Product2_039.jpg,189e7568-355e-44ad-8f47-e86fc90300e6.webp
+train,fake,Product2,fake_Product2_040.jpg,9f8565bf-7a36-436a-99a0-52c95c1cf2ab.webp
+train,fake,Product2,fake_Product2_041.jpg,ceef8ec8-a65c-4b5c-9f69-704d96a06ab4.png
+train,fake,Product2,fake_Product2_042.jpg,Screenshot 2026-11-27 215647.png
+train,fake,Product2,fake_Product2_043.jpg,ff42a118-a8d8-4eb0-9d3a-0e86382e9e79.png
+train,fake,Product2,fake_Product2_044.jpg,9c5d488d-e723-4ab5-9f75-daa471a8989b.webp
+train,fake,Product2,fake_Product2_045.jpg,4930a358-da70-4f0e-8945-817a56f43950.webp
+train,fake,Product2,fake_Product2_046.jpg,Screenshot 2026-11-27 145231.png
+train,fake,Product3,fake_Product3_001.jpg,Screenshot 2026-11-28 102032.png
+train,fake,Product3,fake_Product3_002.jpg,ead16f28-206d-4846-ab05-c3768cf289de.webp
+train,fake,Product3,fake_Product3_003.jpg,3bab58ef-b6f4-4630-8300-d501044c436b.webp
+train,fake,Product3,fake_Product3_004.jpg,506c6366-8093-4a03-84bb-f2d7555dc7e7.webp
+train,fake,Product3,fake_Product3_005.jpg,Screenshot 2026-11-28 102631.png
+train,fake,Product3,fake_Product3_006.jpg,69096eb8-9076-474d-b6a6-866d332b2782.webp
+train,fake,Product3,fake_Product3_007.jpg,b3604664-36e7-43a9-9432-d7e568a8698f.webp
+train,fake,Product3,fake_Product3_008.jpg,47138839-9f39-482e-b2cc-c15a811b0d6a.webp
+train,fake,Product3,fake_Product3_009.jpg,Screenshot 2026-11-28 101623.png
+train,fake,Product3,fake_Product3_010.jpg,Screenshot 2026-11-28 102109.png
+train,fake,Product3,fake_Product3_011.jpg,Screenshot 2026-11-28 102239.png
+train,fake,Product3,fake_Product3_012.jpg,Screenshot 2026-11-28 102339.png
+train,fake,Product3,fake_Product3_013.jpg,7517ab0d-e84d-4fc3-abbe-4bce7cf8dbad.webp
+train,fake,Product3,fake_Product3_014.jpg,d415dc41-a8fb-4337-bff8-183cd6ab4261.webp
+train,fake,Product3,fake_Product3_015.jpg,9420b744-3b95-4e25-a973-80868d2586ba.webp
+train,fake,Product3,fake_Product3_016.jpg,409813da-9758-41f4-8c9b-ce9abe0235ec.webp
+train,fake,Product3,fake_Product3_017.jpg,29a6126e-f33c-4db6-8f6e-314687809d27.webp
+train,fake,Product3,fake_Product3_018.jpg,ca802f58-4663-455d-b993-ca6437672804.webp
+train,fake,Product3,fake_Product3_019.jpg,47d904b4-427c-4b5e-ae21-29949d9253b8.webp
+train,fake,Product3,fake_Product3_020.jpg,997c974a-b4f2-4872-94a0-52d61c54c4bf.webp
+train,fake,Product3,fake_Product3_021.jpg,4af43fc0-18b6-49da-88ae-6f42edcbefa1.webp
+train,fake,Product3,fake_Product3_022.jpg,Screenshot 2026-11-28 101453.png
+train,fake,Product3,fake_Product3_023.jpg,Screenshot 2026-11-28 101907.png
+train,fake,Product3,fake_Product3_024.jpg,7bd9e0e1-c2e7-4cbe-89de-a1c97ee38739.webp
+train,fake,Product3,fake_Product3_025.jpg,1d7fe062-8f3a-4c44-b14a-43c7f497f417.webp
+train,fake,Product3,fake_Product3_026.jpg,e9dfa565-f039-48cc-8826-0fe5e76d7bb6.webp
+train,fake,Product3,fake_Product3_027.jpg,6f8abb2d-c540-4a7d-a205-4779a97eb925.webp
+train,fake,Product3,fake_Product3_028.jpg,239be6f3-84c3-4857-accc-753f67d6912f.webp
+train,fake,Product3,fake_Product3_029.jpg,Screenshot 2026-11-28 102143.png
+train,fake,Product3,fake_Product3_030.jpg,Screenshot 2026-11-28 102356.png
+train,fake,Product3,fake_Product3_031.jpg,42874e4e-1d0b-4f24-9e74-189813299108.webp
+train,fake,Product3,fake_Product3_032.jpg,8d6b1dcc-ca0f-43c3-9cd7-d242773b4ce1.webp
+train,fake,Product3,fake_Product3_033.jpg,b2e19cb4-ab2c-47f0-99e8-48c9935f09d9.webp
+train,fake,Product3,fake_Product3_034.jpg,7bbdc7a3-f6dc-4b69-bea8-5f93e508a793.webp
+train,fake,Product3,fake_Product3_035.jpg,08c82679-de79-4d0f-ba5f-f27211f97439.webp
+train,fake,Product3,fake_Product3_036.jpg,8f3fbe5e-2645-48e9-a768-5ff0789acefd.webp
+train,fake,Product3,fake_Product3_037.jpg,Screenshot 2026-11-28 101549.png
+train,fake,Product3,fake_Product3_038.jpg,Screenshot 2026-11-28 102506.png
+train,fake,Product3,fake_Product3_039.jpg,631a83bf-3e08-4fa9-a8d3-245f6784f475.webp
+train,fake,Product3,fake_Product3_040.jpg,f3dd1c7d-dcd6-4b7d-b209-018439afcf5c.webp
+train,fake,Product3,fake_Product3_041.jpg,Screenshot 2026-11-28 101415.png
+train,fake,Product3,fake_Product3_042.jpg,608ad304-b7db-49e9-9b25-0f47047fe25d.png
+train,fake,Product3,fake_Product3_043.jpg,Screenshot 2026-11-28 101513.png
+train,fake,Product3,fake_Product3_044.jpg,fcc54054-40eb-4361-bb0d-ec93b850a1fc.webp
+train,fake,Product3,fake_Product3_045.jpg,c1762a85-ef4e-4874-9cee-75d8942c2fd2.webp
+train,fake,Product3,fake_Product3_046.jpg,Screenshot 2026-11-28 102303.png
+train,fake,Product4,fake_Product4_001.jpg,WhatsApp Image 2026-11-23 at 2.15.19 PM.jpeg
+train,fake,Product4,fake_Product4_002.jpg,img042_fake_batch_number.jpg
+train,fake,Product4,fake_Product4_003.jpg,img116_fake_mfg_date.jpg
+train,fake,Product4,fake_Product4_004.jpg,img100_text_mismatch.jpg
+train,fake,Product4,fake_Product4_005.jpg,WhatsApp Image 2026-11-23 at 2.15.18 PM.jpeg
+train,fake,Product4,fake_Product4_006.jpg,WhatsApp Image 2026-11-23 at 2.14.42 PM.jpeg
+train,fake,Product4,fake_Product4_007.jpg,img109_fake_mfg_date.jpg
+train,fake,Product4,fake_Product4_008.jpg,img044_fake_cap.jpg
+train,fake,Product4,fake_Product4_009.jpg,img046_fake_batch_number.jpg
+train,fake,Product4,fake_Product4_010.jpg,img076_text_mismatch.jpg
+train,fake,Product4,fake_Product4_011.jpg,WhatsApp Image 2026-11-23 at 2.15.05 PM.jpeg
+train,fake,Product4,fake_Product4_012.jpg,img060_fake_barcode.jpg
+train,fake,Product4,fake_Product4_013.jpg,img034_fake_cap.jpg
+train,fake,Product4,fake_Product4_014.jpg,img121_fake_mfg_date.jpg
+train,fake,Product4,fake_Product4_015.jpg,WhatsApp Image 2026-11-23 at 2.15.21 PM0.jpeg
+train,fake,Product4,fake_Product4_016.jpg,WhatsApp Image 2026-11-23 at 2.15.15 PM.jpeg
+train,fake,Product4,fake_Product4_017.jpg,img099_fake_qr.jpg
+train,fake,Product4,fake_Product4_018.jpg,img021_fake_cap.jpg
+train,fake,Product4,fake_Product4_019.jpg,WhatsApp Image 2026-11-23 at 2.15.11 PM.jpeg
+train,fake,Product4,fake_Product4_020.jpg,WhatsApp Image 2026-11-23 at 2.15.20 PM a.jpeg
+train,fake,Product4,fake_Product4_021.jpg,WhatsApp Image 2026-11-23 at 2.15.16 PM.jpeg
+train,fake,Product4,fake_Product4_022.jpg,img125_fake_mfg_date.jpg
+train,fake,Product4,fake_Product4_023.jpg,WhatsApp Image 2026-11-23 at 2.14.47 PM.jpeg
+train,fake,Product4,fake_Product4_024.jpg,WhatsApp Image 2026-11-23 at 2.15.21 PMz.jpeg
+train,fake,Product4,fake_Product4_025.jpg,WhatsApp Image 2026-11-23 at 2.14.55 PM.jpeg
+train,fake,Product4,fake_Product4_026.jpg,WhatsApp Image 2026-11-23 at 2.15.06 PM.jpeg
+train,fake,Product4,fake_Product4_027.jpg,WhatsApp Image 2026-11-23 at 2.14.41 PM.jpeg
+train,fake,Product4,fake_Product4_028.jpg,img085_text_mismatch.jpg
+train,fake,Product4,fake_Product4_029.jpg,img091_fake_qr.jpg
+train,fake,Product4,fake_Product4_030.jpg,WhatsApp Image 2026-11-23 at 2.14.44 PM.jpeg
+train,fake,Product4,fake_Product4_031.jpg,img043_logo_mismatch.jpg
+train,fake,Product4,fake_Product4_032.jpg,WhatsApp Image 2026-11-23 at 2.14.56 PM.jpeg
+train,fake,Product4,fake_Product4_033.jpg,img047_fake_batch_number.jpg
+train,fake,Product4,fake_Product4_034.jpg,img097_text_mismatch.jpg
+train,fake,Product4,fake_Product4_035.jpg,img057_fake_barcode.jpg
+train,fake,Product4,fake_Product4_036.jpg,img107_fake_qr.jpg
+train,fake,Product4,fake_Product4_037.jpg,img034_fake_barcode.jpg
+train,fake,Product4,fake_Product4_038.jpg,img056_logo_mismatch.jpg
+train,fake,Product4,fake_Product4_039.jpg,img027_fake_barcode.jpg
+train,fake,Product4,fake_Product4_040.jpg,img062_fake_barcode.jpg
+train,fake,Product4,fake_Product4_041.jpg,img049_fake_batch_number.jpg
+train,fake,Product4,fake_Product4_042.jpg,WhatsApp Image 2026-11-23 at 2.15.22 PM.jpeg
+train,fake,Product4,fake_Product4_043.jpg,WhatsApp Image 2026-11-23 at 2.15.07 PM.jpeg
+train,fake,Product4,fake_Product4_044.jpg,img024_fake_cap.jpg
+train,fake,Product5,fake_Product5_001.jpg,Screenshot 2026-11-28 115407.png
+train,fake,Product5,fake_Product5_002.jpg,Screenshot 2026-11-28 115126.png
+train,fake,Product5,fake_Product5_003.jpg,WhatsApp Image 2026-11-23 at 2.15.34 PM`.jpeg
+train,fake,Product5,fake_Product5_004.jpg,Screenshot 2026-11-28 115232.png
+train,fake,Product5,fake_Product5_005.jpg,l.jpeg
+train,fake,Product5,fake_Product5_006.jpg,3.jpeg
+train,fake,Product5,fake_Product5_007.jpg,WhatsApp Image 2026-11-23 at 2.15.30 PM.jpeg
+train,fake,Product5,fake_Product5_008.jpg,WhatsApp Image 2026-11-23 at 2.15.24 PM.jpeg
+train,fake,Product5,fake_Product5_009.jpg,Screenshot 2026-11-28 114118.png
+train,fake,Product5,fake_Product5_010.jpg,WhatsApp Image 2026-11-23 at 2.15.32 PM.jpeg
+train,fake,Product5,fake_Product5_011.jpg,WhatsApp Image 2026-11-23 at 2.15.33 PM.jpeg
+train,fake,Product5,fake_Product5_012.jpg,Screenshot 2026-11-28 114225.png
+train,fake,Product5,fake_Product5_013.jpg,WhatsApp Image 2026-11-23 at 2.15.31 PM.jpeg
+train,fake,Product5,fake_Product5_014.jpg,Screenshot 2026-11-28 115110.png
+train,fake,Product5,fake_Product5_015.jpg,Screenshot 2026-11-28 115159.png
+train,fake,Product5,fake_Product5_016.jpg,Screenshot 2026-11-28 115554.png
+train,fake,Product5,fake_Product5_017.jpg,5.jpeg
+train,fake,Product5,fake_Product5_018.jpg,Screenshot 2026-11-28 115144.png
+train,fake,Product5,fake_Product5_019.jpg,WhatsApp Image 2026-11-23 at 2.15.25 PMoi.jpeg
+train,fake,Product5,fake_Product5_020.jpg,Screenshot 2026-11-28 113914.png
+train,fake,Product5,fake_Product5_021.jpg,aaa.jpeg
+train,fake,Product5,fake_Product5_022.jpg,WhatsApp Image 2026-11-23 at 2.15.32 PMa.jpeg
+train,fake,Product5,fake_Product5_023.jpg,Screenshot 2026-11-28 115709.png
+train,fake,Product5,fake_Product5_024.jpg,WhatsApp Image 2026-11-23 at 2.15.34 PM.jpeg
+train,fake,Product5,fake_Product5_025.jpg,78.jpeg
+train,fake,Product5,fake_Product5_026.jpg,Screenshot 2026-11-28 115215.png
+train,fake,Product5,fake_Product5_027.jpg,Screenshot 2026-11-28 115054.png
+train,fake,Product5,fake_Product5_028.jpg,WhatsApp Image 2026-11-23 at 2.15.29 PM.jpeg
+train,fake,Product5,fake_Product5_029.jpg,kk.jpeg
+train,fake,Product5,fake_Product5_030.jpg,Screenshot 2026-11-28 114153.png
+train,fake,Product5,fake_Product5_031.jpg,Screenshot 2026-11-28 115538.png
+train,fake,Product5,fake_Product5_032.jpg,Screenshot 2026-11-28 115437.png
+train,fake,Product5,fake_Product5_033.jpg,Screenshot 2026-11-28 115638.png
+train,fake,Product5,fake_Product5_034.jpg,Screenshot 2026-11-28 115509.png
+train,fake,Product5,fake_Product5_035.jpg,q.jpeg
+train,fake,Product5,fake_Product5_036.jpg,Screenshot 2026-11-28 114208.png
+train,fake,Product5,fake_Product5_037.jpg,WhatsApp Image 2026-11-23 at 2.15.30 PM11.jpeg
+train,fake,Product5,fake_Product5_038.jpg,WhatsApp Image 2026-11-23 at 2.15.28 PM.jpeg
+train,fake,Product5,fake_Product5_039.jpg,WhatsApp Image 2026-11-23 at 2.15.25 PM.jpeg
+train,fake,Product5,fake_Product5_040.jpg,WhatsApp Image 2026-11-23 at 2.15.35 PMw.jpeg
+train,fake,Product5,fake_Product5_041.jpg,Screenshot 2026-11-28 115523.png
+train,fake,Product5,fake_Product5_042.jpg,Screenshot 2026-11-28 114241.png
+train,fake,Product5,fake_Product5_043.jpg,Screenshot 2026-11-28 114136.png
+train,fake,Product5,fake_Product5_044.jpg,Screenshot 2026-11-28 115351.png
+train,fake,Product5,fake_Product5_045.jpg,Screenshot 2026-11-28 115453.png
+train,fake,Product5,fake_Product5_046.jpg,Screenshot 2026-11-28 115652.png
+train,fake,Product6,fake_Product6_001.jpg,Screenshot 2026-11-28 113108.png
+train,fake,Product6,fake_Product6_002.jpg,7bc7bb7c-152b-469a-89da-23de0f682c96.webp
+train,fake,Product6,fake_Product6_003.jpg,669cf3cd-392f-4f6a-9305-074b17d72dd1.webp
+train,fake,Product6,fake_Product6_004.jpg,Screenshot 2026-11-28 110249.png
+train,fake,Product6,fake_Product6_005.jpg,5.jpeg
+train,fake,Product6,fake_Product6_006.jpg,Screenshot 2026-11-28 105657.png
+train,fake,Product6,fake_Product6_007.jpg,Screenshot 2026-11-28 112247.png
+train,fake,Product6,fake_Product6_008.jpg,56.jpeg
+train,fake,Product6,fake_Product6_009.jpg,b464c11b-1c46-4320-9f22-e5e3306a3e62.webp
+train,fake,Product6,fake_Product6_010.jpg,WhatsApp Image 2026-11-23 at 3.29.35 PM.jpeg
+train,fake,Product6,fake_Product6_011.jpg,Screenshot 2026-11-28 112305.png
+train,fake,Product6,fake_Product6_012.jpg,Screenshot 2026-11-28 111845.png
+train,fake,Product6,fake_Product6_013.jpg,Screenshot 2026-11-28 112011.png
+train,fake,Product6,fake_Product6_014.jpg,Screenshot 2026-11-28 111448.png
+train,fake,Product6,fake_Product6_015.jpg,Screenshot 2026-11-28 112337.png
+train,fake,Product6,fake_Product6_016.jpg,Screenshot 2026-11-28 113250.png
+train,fake,Product6,fake_Product6_017.jpg,hi.jpeg
+train,fake,Product6,fake_Product6_018.jpg,Screenshot 2026-11-28 105741.png
+train,fake,Product6,fake_Product6_019.jpg,c717e99c-9206-4af8-8e87-feaf6096f9d0.webp
+train,fake,Product6,fake_Product6_020.jpg,WhatsApp Image 2026-11-23 at 3.29.20 PM.jpeg
+train,fake,Product6,fake_Product6_021.jpg,Screenshot 2026-11-28 111757.png
+train,fake,Product6,fake_Product6_022.jpg,WhatsApp Image 2026-11-23 at 3.29.51 PM.jpeg
+train,fake,Product6,fake_Product6_023.jpg,WhatsApp Image 2026-11-23 at 3.29.45 PM.jpeg
+train,fake,Product6,fake_Product6_024.jpg,d9f2303b-8706-4074-9a2b-c90c6197a9f0.webp
+train,fake,Product6,fake_Product6_025.jpg,Screenshot 2026-11-28 105723.png
+train,fake,Product6,fake_Product6_026.jpg,Screenshot 2026-11-28 110341.png
+train,fake,Product6,fake_Product6_027.jpg,221313f9-0e73-4d89-9520-69f7db421e17.webp
+train,fake,Product6,fake_Product6_028.jpg,Screenshot 2026-11-28 113218.png
+train,fake,Product6,fake_Product6_029.jpg,WhatsApp Image 2026-11-23 at 3.29.14 PM.jpeg
+train,fake,Product6,fake_Product6_030.jpg,Screenshot 2026-11-28 110408.png
+train,fake,Product6,fake_Product6_031.jpg,Screenshot 2026-11-28 105758.png
+train,fake,Product6,fake_Product6_032.jpg,ij.jpeg
+train,fake,Product6,fake_Product6_033.jpg,WhatsApp Image 2026-11-23 at 3.29.52 PM.jpeg
+train,fake,Product6,fake_Product6_034.jpg,WhatsApp Image 2026-11-23 at 3.29.24 PM.jpeg
+train,fake,Product6,fake_Product6_035.jpg,Screenshot 2026-11-28 111813.png
+train,fake,Product6,fake_Product6_036.jpg,Screenshot 2026-11-28 113048.png
+train,fake,Product6,fake_Product6_037.jpg,Screenshot 2026-11-28 111618.png
+train,fake,Product6,fake_Product6_038.jpg,Screenshot 2026-11-28 111602.png
+train,fake,Product6,fake_Product6_039.jpg,WhatsApp Image 2026-11-23 at 3.29.38 PM.jpeg
+train,fake,Product6,fake_Product6_040.jpg,Screenshot 2026-11-28 112231.png
+train,fake,Product6,fake_Product6_041.jpg,WhatsApp Image 2026-11-23 at 3.29.50 PM.jpeg
+train,fake,Product6,fake_Product6_042.jpg,es.jpeg
+train,fake,Product6,fake_Product6_043.jpg,Screenshot 2026-11-28 113234.png
+train,fake,Product6,fake_Product6_044.jpg,fg.jpeg
+train,fake,Product6,fake_Product6_045.jpg,Screenshot 2026-11-28 110308.png
+train,fake,Product6,fake_Product6_046.jpg,4569.jpeg
+train,fake,Product7,fake_Product7_001.jpg,d4b4f0c8-e466-452d-890e-df878146ad58.webp
+train,fake,Product7,fake_Product7_002.jpg,7edbd942-ca3c-461e-a745-e01e00ee1692.webp
+train,fake,Product7,fake_Product7_003.jpg,ca779c2d-e9a8-431d-a766-dd7093d1e286.webp
+train,fake,Product7,fake_Product7_004.jpg,WhatsApp Image 2026-11-27 at 2.53.54 PM (1).jpeg
+train,fake,Product7,fake_Product7_005.jpg,0290bd6e-3f0c-483e-b211-67143eb66c46.webp
+train,fake,Product7,fake_Product7_006.jpg,WhatsApp Image 2026-11-27 at 2.53.54 PM.jpeg
+train,fake,Product7,fake_Product7_007.jpg,WhatsApp Image 2026-11-27 at 2.53.56 PM (3).jpeg
+train,fake,Product7,fake_Product7_008.jpg,c68bba79-2789-4133-a5a8-843e17757248.webp
+train,fake,Product7,fake_Product7_009.jpg,3ab34425-5b04-49d9-ab9f-ed1ea4eae44a.webp
+train,fake,Product7,fake_Product7_010.jpg,WhatsApp Image 2026-11-27 at 2.53.56 PM.jpeg
+train,fake,Product7,fake_Product7_011.jpg,d0ac051e-496a-47d0-a8d4-9732fb0260b7.webp
+train,fake,Product7,fake_Product7_012.jpg,da72341c-a908-42be-ab75-028c5631fc48.webp
+train,fake,Product7,fake_Product7_013.jpg,WhatsApp Image 2026-11-27 at 2.30.20 PM (1).jpeg
+train,fake,Product7,fake_Product7_014.jpg,WhatsApp Image 2026-11-27 at 2.53.57 PM (2).jpeg
+train,fake,Product7,fake_Product7_015.jpg,b0a363f0-d3b0-487b-85e1-6084b6c8cf96.webp
+train,fake,Product7,fake_Product7_016.jpg,ae37911b-49ba-448c-a0c1-d2c98d93c928.webp
+train,fake,Product7,fake_Product7_017.jpg,WhatsApp Image 2026-11-27 at 2.53.53 PM (1).jpeg
+train,fake,Product7,fake_Product7_018.jpg,455575f5-7faf-441d-8cc6-8cedb6ae9d56.webp
+train,fake,Product7,fake_Product7_019.jpg,WhatsApp Image 2026-11-27 at 2.53.59 PM (1).jpeg
+train,fake,Product7,fake_Product7_020.jpg,WhatsApp Image 2026-11-27 at 2.53.58 PM (2).jpeg
+train,fake,Product7,fake_Product7_021.jpg,WhatsApp Image 2026-11-27 at 2.30.16 PM.jpeg
+train,fake,Product7,fake_Product7_022.jpg,WhatsApp Image 2026-11-27 at 2.53.57 PM.jpeg
+train,fake,Product7,fake_Product7_023.jpg,7d2befd0-63d2-41b9-9f8d-40059050f1d3.webp
+train,fake,Product7,fake_Product7_024.jpg,28de24ab-35f5-4623-90ae-5e120e5cc767.webp
+train,fake,Product7,fake_Product7_025.jpg,WhatsApp Image 2026-11-27 at 2.53.56 PM (1).jpeg
+train,fake,Product7,fake_Product7_026.jpg,d6ef1b1c-4181-4c26-a9b9-af04b0814dfa.webp
+train,fake,Product7,fake_Product7_027.jpg,WhatsApp Image 2026-11-27 at 2.30.27 PM (1).jpeg
+train,fake,Product7,fake_Product7_028.jpg,dd22e238-2f0f-4d5a-9189-45a5ef619779.webp
+train,fake,Product7,fake_Product7_029.jpg,2bcd453a-3220-4e07-a380-be9e4615b8c2.webp
+train,fake,Product7,fake_Product7_030.jpg,efa120b4-a5d0-4ccc-a03b-34a76acb73f3.webp
+train,fake,Product7,fake_Product7_031.jpg,642f8f6c-c1f9-412f-a5b6-2959b3d956c9.webp
+train,fake,Product7,fake_Product7_032.jpg,WhatsApp Image 2026-11-27 at 2.53.57 PM (1).jpeg
+train,fake,Product7,fake_Product7_033.jpg,6b725934-2b35-4aa5-99aa-6b7138bb6057.webp
+train,fake,Product7,fake_Product7_034.jpg,WhatsApp Image 2026-11-27 at 2.30.22 PM (1).jpeg
+train,fake,Product7,fake_Product7_035.jpg,WhatsApp Image 2026-11-27 at 2.53.55 PM (1).jpeg
+train,fake,Product7,fake_Product7_036.jpg,73cc1501-5da4-47e9-9734-464dc69d384b.webp
+train,fake,Product7,fake_Product7_037.jpg,73d7f83d-0254-4221-b658-f9cc30ebb8c9.webp
+train,fake,Product7,fake_Product7_038.jpg,WhatsApp Image 2026-11-27 at 2.30.24 PM (1).jpeg
+train,fake,Product7,fake_Product7_039.jpg,WhatsApp Image 2026-11-27 at 2.53.53 PM.jpeg
+train,fake,Product7,fake_Product7_040.jpg,WhatsApp Image 2026-11-27 at 2.30.21 PM (2).jpeg
+train,fake,Product7,fake_Product7_041.jpg,WhatsApp Image 2026-11-27 at 2.53.55 PM.jpeg
+train,fake,Product7,fake_Product7_042.jpg,WhatsApp Image 2026-11-27 at 2.53.59 PM.jpeg
+train,fake,Product7,fake_Product7_043.jpg,WhatsApp Image 2026-11-27 at 2.53.56 PM (2).jpeg
+train,fake,Product7,fake_Product7_044.jpg,WhatsApp Image 2026-11-27 at 2.30.25 PM.jpeg
+train,fake,Product7,fake_Product7_045.jpg,WhatsApp Image 2026-11-27 at 2.53.54 PM (2).jpeg
+train,fake,Product7,fake_Product7_046.jpg,WhatsApp Image 2026-11-27 at 2.53.58 PM (1).jpeg
+train,fake,Product8,fake_Product8_001.jpg,WhatsApp Image 2026-11-27 at 12.40.23 PM (1).jpeg
+train,fake,Product8,fake_Product8_002.jpg,d1c4d849-5a66-4558-a06d-b2829d155b58.webp
+train,fake,Product8,fake_Product8_003.jpg,86801898-1050-4fd9-855c-06b6568f356e.webp
+train,fake,Product8,fake_Product8_004.jpg,307fdf77-9a40-43bb-a18d-52fe62a48049.webp
+train,fake,Product8,fake_Product8_005.jpg,d5c70fd0-0dca-4d07-8587-254eabd9ca17.webp
+train,fake,Product8,fake_Product8_006.jpg,9637e506-8491-4958-94a2-4b398d5ba9c2.webp
+train,fake,Product8,fake_Product8_007.jpg,WhatsApp Image 2026-11-27 at 12.40.21 PM.jpeg
+train,fake,Product8,fake_Product8_008.jpg,5fff0269-26fc-4701-9f3d-a929a97abfbe.webp
+train,fake,Product8,fake_Product8_009.jpg,18d93fb8-2a1d-4630-8931-b4e8b9e682b0.webp
+train,fake,Product8,fake_Product8_010.jpg,WhatsApp Image 2026-11-27 at 12.40.22 PM.jpeg
+train,fake,Product8,fake_Product8_011.jpg,f9ca6c4d-63cb-4e94-862d-8aa916f70e23.webp
+train,fake,Product8,fake_Product8_012.jpg,05a838c5-0b0c-4c3a-8fec-81e0db87e23c.webp
+train,fake,Product8,fake_Product8_013.jpg,3cd6309e-4956-4138-b3f7-63c93231842c.webp
+train,fake,Product8,fake_Product8_014.jpg,48015df1-e363-4278-868a-d3ba388c0c8f.webp
+train,fake,Product8,fake_Product8_015.jpg,7cce65ef-646a-4e1e-88cf-ca2a98e566fb.webp
+train,fake,Product8,fake_Product8_016.jpg,cf428ca3-2787-44af-9553-0d6a9e7b4a5a.webp
+train,fake,Product8,fake_Product8_017.jpg,d358e1a4-35d7-4bb2-8592-1ec6f9ab1a08.webp
+train,fake,Product8,fake_Product8_018.jpg,4261cac1-6b30-4055-a9e8-022f0e5d9704.webp
+train,fake,Product8,fake_Product8_019.jpg,WhatsApp Image 2026-11-27 at 12.40.21 PM (2).jpeg
+train,fake,Product8,fake_Product8_020.jpg,WhatsApp Image 2026-11-27 at 12.40.21 PM (1).jpeg
+train,fake,Product8,fake_Product8_021.jpg,WhatsApp Image 2026-11-27 at 12.40.20 PM (1).jpeg
+train,fake,Product8,fake_Product8_022.jpg,43410849-36ec-4a75-90ce-74b8510aba9c.webp
+train,fake,Product8,fake_Product8_023.jpg,71af0408-e9c5-45b9-a892-04b2b9e39224.webp
+train,fake,Product8,fake_Product8_024.jpg,e8a18410-9cbd-46b3-aa89-f408cf64c2a3.webp
+train,fake,Product8,fake_Product8_025.jpg,6ff5b8c1-0965-4f22-8e17-0dfc51b0c890.webp
+train,fake,Product8,fake_Product8_026.jpg,d39c46e2-a6d5-47ed-b12f-8b90772bca41.webp
+train,fake,Product8,fake_Product8_027.jpg,WhatsApp Image 2026-11-27 at 12.40.22 PM (2).jpeg
+train,fake,Product8,fake_Product8_028.jpg,edafb42b-c10a-4d4f-b1ae-8ec47576a72e.webp
+train,fake,Product8,fake_Product8_029.jpg,302af39f-0e19-4f57-acbf-24f40e703c5e.webp
+train,fake,Product8,fake_Product8_030.jpg,WhatsApp Image 2026-11-27 at 12.40.22 PM (1).jpeg
+train,fake,Product8,fake_Product8_031.jpg,4f06e54a-67c0-45d3-a4dd-4319985be188.webp
+train,fake,Product8,fake_Product8_032.jpg,WhatsApp Image 2026-11-27 at 12.40.19 PM (2).jpeg
+train,fake,Product8,fake_Product8_033.jpg,f81609dd-4b06-4ae2-8753-49fdb7c65682.webp
+train,fake,Product8,fake_Product8_034.jpg,WhatsApp Image 2026-11-27 at 12.40.19 PM.jpeg
+train,fake,Product8,fake_Product8_035.jpg,70034a16-5554-4482-be9a-a020f937ec20.webp
+train,fake,Product8,fake_Product8_036.jpg,WhatsApp Image 2026-11-27 at 12.40.20 PM.jpeg
+train,fake,Product8,fake_Product8_037.jpg,50053abf-44a8-444f-ac24-69b06ba2eaf4.webp
+train,fake,Product8,fake_Product8_038.jpg,de1d09d1-afb2-49c6-868e-4ca7eed6ed74.webp
+train,fake,Product8,fake_Product8_039.jpg,20a131cb-f272-4c93-aad5-6ada5caa40ee.webp
+train,fake,Product8,fake_Product8_040.jpg,e2c2ba8b-0c68-4593-962d-372b23981f31.webp
+train,fake,Product8,fake_Product8_041.jpg,518df377-bc7d-4504-a21d-a8c656e2b03a.webp
+train,fake,Product9,fake_Product9_001.jpg,Screenshot 2026-11-28 103619.png
+train,fake,Product9,fake_Product9_002.jpg,WhatsApp Image 2026-11-23 at 3.21.53 PM.jpeg
+train,fake,Product9,fake_Product9_003.jpg,WhatsApp Image 2026-11-23 at 3.21.42 PM (1).jpeg
+train,fake,Product9,fake_Product9_004.jpg,WhatsApp Image 2026-11-23 at 3.21.49 PM (2).jpeg
+train,fake,Product9,fake_Product9_005.jpg,WhatsApp Image 2026-11-23 at 3.21.36 PM.jpeg
+train,fake,Product9,fake_Product9_006.jpg,WhatsApp Image 2026-11-23 at 3.21.42 PM (2).jpeg
+train,fake,Product9,fake_Product9_007.jpg,Screenshot 2026-11-28 103744.png
+train,fake,Product9,fake_Product9_008.jpg,WhatsApp Image 2026-11-23 at 3.21.41 PM (2).jpeg
+train,fake,Product9,fake_Product9_009.jpg,WhatsApp Image 2026-11-23 at 3.21.33 PM (1).jpeg
+train,fake,Product9,fake_Product9_010.jpg,WhatsApp Image 2026-11-23 at 3.21.34 PM.jpeg
+train,fake,Product9,fake_Product9_011.jpg,WhatsApp Image 2026-11-23 at 3.21.33 PM.jpeg
+train,fake,Product9,fake_Product9_012.jpg,WhatsApp Image 2026-11-23 at 3.21.37 PM (2).jpeg
+train,fake,Product9,fake_Product9_013.jpg,WhatsApp Image 2026-11-23 at 3.21.51 PM (2).jpeg
+train,fake,Product9,fake_Product9_014.jpg,WhatsApp Image 2026-11-23 at 3.21.52 PM (1).jpeg
+train,fake,Product9,fake_Product9_015.jpg,WhatsApp Image 2026-11-23 at 3.21.53 PM (1).jpeg
+train,fake,Product9,fake_Product9_016.jpg,WhatsApp Image 2026-11-23 at 3.21.50 PM (2).jpeg
+train,fake,Product9,fake_Product9_017.jpg,WhatsApp Image 2026-11-23 at 3.21.28 PM (1).jpeg
+train,fake,Product9,fake_Product9_018.jpg,WhatsApp Image 2026-11-23 at 3.21.28 PM.jpeg
+train,fake,Product9,fake_Product9_019.jpg,Screenshot 2026-11-28 103245.png
+train,fake,Product9,fake_Product9_020.jpg,WhatsApp Image 2026-11-23 at 3.21.28 PM (2).jpeg
+train,fake,Product9,fake_Product9_021.jpg,WhatsApp Image 2026-11-23 at 3.21.37 PM (1).jpeg
+train,fake,Product9,fake_Product9_022.jpg,WhatsApp Image 2026-11-23 at 3.21.44 PM.jpeg
+train,fake,Product9,fake_Product9_023.jpg,WhatsApp Image 2026-11-23 at 3.21.36 PM (1).jpeg
+train,fake,Product9,fake_Product9_024.jpg,WhatsApp Image 2026-11-23 at 3.21.35 PM.jpeg
+train,fake,Product9,fake_Product9_025.jpg,WhatsApp Image 2026-11-23 at 3.21.51 PM (1).jpeg
+train,fake,Product9,fake_Product9_026.jpg,WhatsApp Image 2026-11-23 at 3.21.49 PM (1).jpeg
+train,fake,Product9,fake_Product9_027.jpg,WhatsApp Image 2026-11-23 at 3.21.44 PM (1).jpeg
+train,fake,Product9,fake_Product9_028.jpg,WhatsApp Image 2026-11-23 at 3.21.27 PM (2).jpeg
+train,fake,Product9,fake_Product9_029.jpg,Screenshot 2026-11-28 103011.png
+train,fake,Product9,fake_Product9_030.jpg,WhatsApp Image 2026-11-23 at 3.21.27 PM (1).jpeg
+train,fake,Product9,fake_Product9_031.jpg,WhatsApp Image 2026-11-23 at 3.21.41 PM (1).jpeg
+train,fake,Product9,fake_Product9_032.jpg,WhatsApp Image 2026-11-23 at 3.21.50 PM.jpeg
+train,fake,Product9,fake_Product9_033.jpg,Screenshot 2026-11-28 103713.png
+train,fake,Product9,fake_Product9_034.jpg,WhatsApp Image 2026-11-23 at 3.21.34 PM (2).jpeg
+train,fake,Product9,fake_Product9_035.jpg,WhatsApp Image 2026-11-23 at 3.21.29 PM (1).jpeg
+train,fake,Product9,fake_Product9_036.jpg,Screenshot 2026-11-28 103028.png
+train,fake,Product9,fake_Product9_037.jpg,Screenshot 2026-11-28 103226.png
+train,fake,Product9,fake_Product9_038.jpg,Screenshot 2026-11-28 103652.png
+train,fake,Product9,fake_Product9_039.jpg,WhatsApp Image 2026-11-23 at 3.21.37 PM.jpeg
+train,fake,Product9,fake_Product9_040.jpg,WhatsApp Image 2026-11-23 at 3.21.50 PM (1).jpeg
+train,fake,Product9,fake_Product9_041.jpg,WhatsApp Image 2026-11-23 at 3.21.27 PM.jpeg
+train,fake,Product9,fake_Product9_042.jpg,WhatsApp Image 2026-11-23 at 3.21.47 PM.jpeg
+train,fake,Product9,fake_Product9_043.jpg,WhatsApp Image 2026-11-23 at 3.21.46 PM.jpeg
+train,fake,Product9,fake_Product9_044.jpg,WhatsApp Image 2026-11-23 at 3.21.46 PM (1).jpeg
+train,genuine,Product1,genuine_Product1_001.jpg,genuine_P1_013.jpg
+train,genuine,Product1,genuine_Product1_002.jpg,genuine_P1_056.webp
+train,genuine,Product1,genuine_Product1_003.jpg,genuine_P1_033.jpg
+train,genuine,Product1,genuine_Product1_004.jpg,genuine_P1_015.png
+train,genuine,Product1,genuine_Product1_005.jpg,genuine_P1_059.webp
+train,genuine,Product1,genuine_Product1_006.jpg,genuine_P1_021.jpg
+train,genuine,Product1,genuine_Product1_007.jpg,genuine_P1_036.jpg
+train,genuine,Product1,genuine_Product1_008.jpg,genuine_P1_022.webp
+train,genuine,Product1,genuine_Product1_009.jpg,genuine_P1_040.jpg
+train,genuine,Product1,genuine_Product1_010.jpg,genuine_P1_058.webp
+train,genuine,Product1,genuine_Product1_011.jpg,genuine_P1_011.jpg
+train,genuine,Product1,genuine_Product1_012.jpg,genuine_P1_006.jpg
+train,genuine,Product1,genuine_Product1_013.jpg,genuine_P1_016.webp
+train,genuine,Product1,genuine_Product1_014.jpg,genuine_P1_048.jpg
+train,genuine,Product1,genuine_Product1_015.jpg,genuine_P1_017.webp
+train,genuine,Product1,genuine_Product1_016.jpg,genuine_P1_044.jpg
+train,genuine,Product1,genuine_Product1_017.jpg,genuine_P1_047.webp
+train,genuine,Product1,genuine_Product1_018.jpg,genuine_P1_024.png
+train,genuine,Product1,genuine_Product1_019.jpg,genuine_P1_054.webp
+train,genuine,Product1,genuine_Product1_020.jpg,genuine_P1_051.webp
+train,genuine,Product1,genuine_Product1_021.jpg,genuine_P1_041.jpg
+train,genuine,Product1,genuine_Product1_022.jpg,genuine_P1_028.jpg
+train,genuine,Product1,genuine_Product1_023.jpg,genuine_P1_004.jpg
+train,genuine,Product1,genuine_Product1_024.jpg,genuine_P1_045.jpg
+train,genuine,Product1,genuine_Product1_025.jpg,genuine_P1_007.jpg
+train,genuine,Product1,genuine_Product1_026.jpg,genuine_P1_060.avif
+train,genuine,Product1,genuine_Product1_027.jpg,genuine_P1_012.jpg
+train,genuine,Product1,genuine_Product1_028.jpg,genuine_P1_020.webp
+train,genuine,Product1,genuine_Product1_029.jpg,genuine_P1_042.jpg
+train,genuine,Product1,genuine_Product1_030.jpg,genuine_P1_030.jpg
+train,genuine,Product1,genuine_Product1_031.jpg,genuine_P1_025.webp
+train,genuine,Product1,genuine_Product1_032.jpg,genuine_P1_029.webp
+train,genuine,Product1,genuine_Product1_033.jpg,genuine_P1_052.webp
+train,genuine,Product1,genuine_Product1_034.jpg,genuine_P1_008.jpg
+train,genuine,Product1,genuine_Product1_035.jpg,genuine_P1_027.jpg
+train,genuine,Product1,genuine_Product1_036.jpg,genuine_P1_001.avif
+train,genuine,Product1,genuine_Product1_037.jpg,genuine_P1_032.jpg
+train,genuine,Product1,genuine_Product1_038.jpg,genuine_P1_037.jpg
+train,genuine,Product1,genuine_Product1_039.jpg,genuine_P1_002.jpg
+train,genuine,Product1,genuine_Product1_040.jpg,genuine_P1_018.webp
+train,genuine,Product1,genuine_Product1_041.jpg,genuine_P1_039.jpg
+train,genuine,Product1,genuine_Product1_042.jpg,genuine_P1_034.jpg
+train,genuine,Product1,genuine_Product1_043.jpg,genuine_P1_009.jpg
+train,genuine,Product2,genuine_Product2_001.jpg,genuine_P2_053.png
+train,genuine,Product2,genuine_Product2_002.jpg,genuine_P2_054.png
+train,genuine,Product2,genuine_Product2_003.jpg,genuine_P2_025.jpeg
+train,genuine,Product2,genuine_Product2_004.jpg,genuine_P2_018.jpg
+train,genuine,Product2,genuine_Product2_005.jpg,genuine_P2_035.webp
+train,genuine,Product2,genuine_Product2_006.jpg,genuine_P2_048.png
+train,genuine,Product2,genuine_Product2_007.jpg,genuine_P2_032.webp
+train,genuine,Product2,genuine_Product2_008.jpg,genuine_P2_010.jpg
+train,genuine,Product2,genuine_Product2_009.jpg,genuine_P2_047.jpg
+train,genuine,Product2,genuine_Product2_010.jpg,genuine_P2_021.jpg
+train,genuine,Product2,genuine_Product2_011.jpg,genuine_P2_052.png
+train,genuine,Product2,genuine_Product2_012.jpg,genuine_P2_012.jpg
+train,genuine,Product2,genuine_Product2_013.jpg,genuine_P2_030.webp
+train,genuine,Product2,genuine_Product2_014.jpg,genuine_P2_019.jpg
+train,genuine,Product2,genuine_Product2_015.jpg,genuine_P2_015.jpg
+train,genuine,Product2,genuine_Product2_016.jpg,genuine_P2_026.jpg
+train,genuine,Product2,genuine_Product2_017.jpg,genuine_P2_022.jpg
+train,genuine,Product2,genuine_Product2_018.jpg,genuine_P2_029.webp
+train,genuine,Product2,genuine_Product2_019.jpg,genuine_P2_013.jpg
+train,genuine,Product2,genuine_Product2_020.jpg,genuine_P2_009.jpg
+train,genuine,Product2,genuine_Product2_021.jpg,genuine_P2_036.webp
+train,genuine,Product2,genuine_Product2_022.jpg,genuine_P2_033.webp
+train,genuine,Product2,genuine_Product2_023.jpg,genuine_P2_007.jpg
+train,genuine,Product2,genuine_Product2_024.jpg,genuine_P2_059.jpeg
+train,genuine,Product2,genuine_Product2_025.jpg,genuine_P2_045.jpg
+train,genuine,Product2,genuine_Product2_026.jpg,genuine_P2_039.webp
+train,genuine,Product2,genuine_Product2_027.jpg,genuine_P2_038.webp
+train,genuine,Product2,genuine_Product2_028.jpg,genuine_P2_014.jpg
+train,genuine,Product2,genuine_Product2_029.jpg,genuine_P2_055.jpg
+train,genuine,Product2,genuine_Product2_030.jpg,genuine_P2_050.png
+train,genuine,Product2,genuine_Product2_031.jpg,genuine_P2_004.jpg
+train,genuine,Product2,genuine_Product2_032.jpg,genuine_P2_046.jpg
+train,genuine,Product2,genuine_Product2_033.jpg,genuine_P2_011.jpg
+train,genuine,Product2,genuine_Product2_034.jpg,genuine_P2_042.png
+train,genuine,Product2,genuine_Product2_035.jpg,genuine_P2_017.jpg
+train,genuine,Product2,genuine_Product2_036.jpg,genuine_P2_058.jpeg
+train,genuine,Product2,genuine_Product2_037.jpg,genuine_P2_024.jpg
+train,genuine,Product2,genuine_Product2_038.jpg,genuine_P2_057.jpeg
+train,genuine,Product2,genuine_Product2_039.jpg,genuine_P2_031.avif
+train,genuine,Product2,genuine_Product2_040.jpg,genuine_P2_027.jpg
+train,genuine,Product2,genuine_Product2_041.jpg,genuine_P2_040.webp
+train,genuine,Product2,genuine_Product2_042.jpg,genuine_P2_006.jpg
+train,genuine,Product2,genuine_Product2_043.jpg,genuine_P2_001.jpg
+train,genuine,Product2,genuine_Product2_044.jpg,genuine_P2_002.jpg
+train,genuine,Product2,genuine_Product2_045.jpg,genuine_P2_049.jpg
+train,genuine,Product2,genuine_Product2_046.jpg,genuine_P2_051.png
+train,genuine,Product3,genuine_Product3_001.jpg,genuine_P3_014.jpg
+train,genuine,Product3,genuine_Product3_002.jpg,genuine_P3_060.jpg
+train,genuine,Product3,genuine_Product3_003.jpg,genuine_P3_021.jpg
+train,genuine,Product3,genuine_Product3_004.jpg,genuine_P3_003.jpg
+train,genuine,Product3,genuine_Product3_005.jpg,genuine_P3_006.jpg
+train,genuine,Product3,genuine_Product3_006.jpg,genuine_P3_005.jpg
+train,genuine,Product3,genuine_Product3_007.jpg,genuine_P3_030.jpg
+train,genuine,Product3,genuine_Product3_008.jpg,genuine_P3_015.jpg
+train,genuine,Product3,genuine_Product3_009.jpg,genuine_P3_019.jpg
+train,genuine,Product3,genuine_Product3_010.jpg,genuine_P3_031.jpg
+train,genuine,Product3,genuine_Product3_011.jpg,genuine_P3_033.avif
+train,genuine,Product3,genuine_Product3_012.jpg,genuine_P3_038.avif
+train,genuine,Product3,genuine_Product3_013.jpg,genuine_P3_032.jpg
+train,genuine,Product3,genuine_Product3_014.jpg,genuine_P3_045.jpg
+train,genuine,Product3,genuine_Product3_015.jpg,genuine_P3_018.jpg
+train,genuine,Product3,genuine_Product3_016.jpg,genuine_P3_056.png
+train,genuine,Product3,genuine_Product3_017.jpg,genuine_P3_042.avif
+train,genuine,Product3,genuine_Product3_018.jpg,genuine_P3_051.jpg
+train,genuine,Product3,genuine_Product3_019.jpg,genuine_P3_039.avif
+train,genuine,Product3,genuine_Product3_020.jpg,genuine_P3_050.jpg
+train,genuine,Product3,genuine_Product3_021.jpg,genuine_P3_007.jpg
+train,genuine,Product3,genuine_Product3_022.jpg,genuine_P3_055.png
+train,genuine,Product3,genuine_Product3_023.jpg,genuine_P3_028.jpg
+train,genuine,Product3,genuine_Product3_024.jpg,genuine_P3_058.avif
+train,genuine,Product3,genuine_Product3_025.jpg,genuine_P3_024.jpg
+train,genuine,Product3,genuine_Product3_026.jpg,genuine_P3_017.jpg
+train,genuine,Product3,genuine_Product3_027.jpg,genuine_P3_026.jpg
+train,genuine,Product3,genuine_Product3_028.jpg,genuine_P3_001.jpg
+train,genuine,Product3,genuine_Product3_029.jpg,genuine_P3_012.jpg
+train,genuine,Product3,genuine_Product3_030.jpg,genuine_P3_059.avif
+train,genuine,Product3,genuine_Product3_031.jpg,genuine_P3_004.jpg
+train,genuine,Product3,genuine_Product3_032.jpg,genuine_P3_011.jpg
+train,genuine,Product3,genuine_Product3_033.jpg,genuine_P3_057.avif
+train,genuine,Product3,genuine_Product3_034.jpg,genuine_P3_010.jpg
+train,genuine,Product3,genuine_Product3_035.jpg,genuine_P3_047.jpg
+train,genuine,Product3,genuine_Product3_036.jpg,genuine_P3_037.avif
+train,genuine,Product3,genuine_Product3_037.jpg,genuine_P3_035.jpg
+train,genuine,Product3,genuine_Product3_038.jpg,genuine_P3_041.avif
+train,genuine,Product3,genuine_Product3_039.jpg,genuine_P3_029.jpg
+train,genuine,Product3,genuine_Product3_040.jpg,genuine_P3_008.jpg
+train,genuine,Product3,genuine_Product3_041.jpg,genuine_P3_048.avif
+train,genuine,Product3,genuine_Product3_042.jpg,genuine_P3_009.jpg
+train,genuine,Product3,genuine_Product3_043.jpg,genuine_P3_013.jpg
+train,genuine,Product3,genuine_Product3_044.jpg,genuine_P3_053.jpg
+train,genuine,Product3,genuine_Product3_045.jpg,genuine_P3_044.avif
+train,genuine,Product3,genuine_Product3_046.jpg,genuine_P3_036.avif
+train,genuine,Product4,genuine_Product4_001.jpg,genuine_P4_003.jpg
+train,genuine,Product4,genuine_Product4_002.jpg,genuine_P4_029.jpg
+train,genuine,Product4,genuine_Product4_003.jpg,genuine_P4_001.jpg
+train,genuine,Product4,genuine_Product4_004.jpg,genuine_P4_0038.png
+train,genuine,Product4,genuine_Product4_005.jpg,genuine_P4_026.jpg
+train,genuine,Product4,genuine_Product4_006.jpg,genuine_P4_014.jpg
+train,genuine,Product4,genuine_Product4_007.jpg,genuine_P4_041.jpg
+train,genuine,Product4,genuine_Product4_008.jpg,genuine_P4_058.jpg
+train,genuine,Product4,genuine_Product4_009.jpg,genuine_P4_004.jpg
+train,genuine,Product4,genuine_Product4_010.jpg,genuine_P4_057.jpg
+train,genuine,Product4,genuine_Product4_011.jpg,genuine_P4_045.jpg
+train,genuine,Product4,genuine_Product4_012.jpg,genuine_P4_035.jpg
+train,genuine,Product4,genuine_Product4_013.jpg,genuine_P4_007.jpg
+train,genuine,Product4,genuine_Product4_014.jpg,genuine_P4_049.jpg
+train,genuine,Product4,genuine_Product4_015.jpg,genuine_P4_055.jpg
+train,genuine,Product4,genuine_Product4_016.jpg,genuine_P4_017.jpg
+train,genuine,Product4,genuine_Product4_017.jpg,genuine_P4_010.jpg
+train,genuine,Product4,genuine_Product4_018.jpg,genuine_P4_021.jpg
+train,genuine,Product4,genuine_Product4_019.jpg,genuine_P4_039.jpg
+train,genuine,Product4,genuine_Product4_020.jpg,genuine_P4_053.jpg
+train,genuine,Product4,genuine_Product4_021.jpg,genuine_P4_056.jpg
+train,genuine,Product4,genuine_Product4_022.jpg,genuine_P4_050.jpg
+train,genuine,Product4,genuine_Product4_023.jpg,genuine_P4_020.jpg
+train,genuine,Product4,genuine_Product4_024.jpg,genuine_P4_023.jpg
+train,genuine,Product4,genuine_Product4_025.jpg,genuine_P4_002.jpg
+train,genuine,Product4,genuine_Product4_026.jpg,genuine_P4_025.jpg
+train,genuine,Product4,genuine_Product4_027.jpg,genuine_P4_006.jpg
+train,genuine,Product4,genuine_Product4_028.jpg,genuine_P4_012.jpg
+train,genuine,Product4,genuine_Product4_029.jpg,genuine_P4_027.jpg
+train,genuine,Product4,genuine_Product4_030.jpg,genuine_P4_052.jpg
+train,genuine,Product4,genuine_Product4_031.jpg,genuine_P4_060.jpg
+train,genuine,Product4,genuine_Product4_032.jpg,genuine_P4_046.jpg
+train,genuine,Product4,genuine_Product4_033.jpg,genuine_P4_037.jpg
+train,genuine,Product4,genuine_Product4_034.jpg,genuine_P4_024.jpg
+train,genuine,Product4,genuine_Product4_035.jpg,genuine_P4_022.jpg
+train,genuine,Product4,genuine_Product4_036.jpg,genuine_P4_048.jpg
+train,genuine,Product4,genuine_Product4_037.jpg,genuine_P4_005.jpg
+train,genuine,Product4,genuine_Product4_038.jpg,genuine_P4_011.jpg
+train,genuine,Product4,genuine_Product4_039.jpg,genuine_P4_047.jpg
+train,genuine,Product4,genuine_Product4_040.jpg,genuine_P4_036.png
+train,genuine,Product4,genuine_Product4_041.jpg,genuine_P4_032.jpg
+train,genuine,Product4,genuine_Product4_042.jpg,genuine_P4_054.jpg
+train,genuine,Product4,genuine_Product4_043.jpg,genuine_P4_040.jpg
+train,genuine,Product4,genuine_Product4_044.jpg,genuine_P4_042.jpg
+train,genuine,Product5,genuine_Product5_001.jpg,genuine_P5_027.jpg
+train,genuine,Product5,genuine_Product5_002.jpg,genuine_P5_032.jpg
+train,genuine,Product5,genuine_Product5_003.jpg,genuine_P5_048.jpg
+train,genuine,Product5,genuine_Product5_004.jpg,genuine_P5_055.jpg
+train,genuine,Product5,genuine_Product5_005.jpg,genuine_P5_022.jpg
+train,genuine,Product5,genuine_Product5_006.jpg,genuine_P5_010.jpg
+train,genuine,Product5,genuine_Product5_007.jpg,genuine_P5_052.jpg
+train,genuine,Product5,genuine_Product5_008.jpg,genuine_P5_039.jpg
+train,genuine,Product5,genuine_Product5_009.jpg,genuine_P5_051.jpg
+train,genuine,Product5,genuine_Product5_010.jpg,genuine_P5_040.jpg
+train,genuine,Product5,genuine_Product5_011.jpg,genuine_P5_029.jpg
+train,genuine,Product5,genuine_Product5_012.jpg,genuine_P5_020.jpg
+train,genuine,Product5,genuine_Product5_013.jpg,genuine_P5_011.jpg
+train,genuine,Product5,genuine_Product5_014.jpg,genuine_P5_013.jpg
+train,genuine,Product5,genuine_Product5_015.jpg,genuine_P5_019.jpg
+train,genuine,Product5,genuine_Product5_016.jpg,genuine_P5_024.jpg
+train,genuine,Product5,genuine_Product5_017.jpg,genuine_P5_056.jpg
+train,genuine,Product5,genuine_Product5_018.jpg,genuine_P5_012.jpg
+train,genuine,Product5,genuine_Product5_019.jpg,genuine_P5_014.jpg
+train,genuine,Product5,genuine_Product5_020.jpg,genuine_P5_049.jpg
+train,genuine,Product5,genuine_Product5_021.jpg,genuine_P5_044.jpg
+train,genuine,Product5,genuine_Product5_022.jpg,genuine_P5_035.jpg
+train,genuine,Product5,genuine_Product5_023.jpg,genuine_P5_018.jpg
+train,genuine,Product5,genuine_Product5_024.jpg,genuine_P5_058.jpg
+train,genuine,Product5,genuine_Product5_025.jpg,genuine_P5_017.jpg
+train,genuine,Product5,genuine_Product5_026.jpg,genuine_P5_030.jpg
+train,genuine,Product5,genuine_Product5_027.jpg,genuine_P5_053.jpg
+train,genuine,Product5,genuine_Product5_028.jpg,genuine_P5_028.jpg
+train,genuine,Product5,genuine_Product5_029.jpg,genuine_P5_036.jpg
+train,genuine,Product5,genuine_Product5_030.jpg,genuine_P5_031.jpg
+train,genuine,Product5,genuine_Product5_031.jpg,genuine_P5_004.jpg
+train,genuine,Product5,genuine_Product5_032.jpg,genuine_P5_001.jpg
+train,genuine,Product5,genuine_Product5_033.jpg,genuine_P5_046.jpg
+train,genuine,Product5,genuine_Product5_034.jpg,genuine_P5_015.jpg
+train,genuine,Product5,genuine_Product5_035.jpg,genuine_P5_033.jpg
+train,genuine,Product5,genuine_Product5_036.jpg,genuine_P5_003.jpg
+train,genuine,Product5,genuine_Product5_037.jpg,genuine_P5_045.jpg
+train,genuine,Product5,genuine_Product5_038.jpg,genuine_P5_034.jpg
+train,genuine,Product5,genuine_Product5_039.jpg,genuine_P5_041.jpg
+train,genuine,Product5,genuine_Product5_040.jpg,genuine_P5_007.jpg
+train,genuine,Product5,genuine_Product5_041.jpg,genuine_P5_037.jpg
+train,genuine,Product5,genuine_Product5_042.jpg,genuine_P5_002.jpg
+train,genuine,Product5,genuine_Product5_043.jpg,genuine_P5_005.jpg
+train,genuine,Product5,genuine_Product5_044.jpg,genuine_P5_054.jpg
+train,genuine,Product5,genuine_Product5_045.jpg,genuine_P5_038.jpg
+train,genuine,Product5,genuine_Product5_046.jpg,genuine_P5_057.jpg
+train,genuine,Product6,genuine_Product6_001.jpg,genuine_P6_045.jpg
+train,genuine,Product6,genuine_Product6_002.jpg,genuine_P6_021.jpg
+train,genuine,Product6,genuine_Product6_003.jpg,genuine_P6_051.jpg
+train,genuine,Product6,genuine_Product6_004.jpg,genuine_P6_058.jpg
+train,genuine,Product6,genuine_Product6_005.jpg,genuine_P6_003.jpg
+train,genuine,Product6,genuine_Product6_006.jpg,genuine_P6_043.avif
+train,genuine,Product6,genuine_Product6_007.jpg,genuine_P6_020.jpg
+train,genuine,Product6,genuine_Product6_008.jpg,genuine_P6_047.jpg
+train,genuine,Product6,genuine_Product6_009.jpg,genuine_P6_056.jpg
+train,genuine,Product6,genuine_Product6_010.jpg,genuine_P6_030.jpg
+train,genuine,Product6,genuine_Product6_011.jpg,genuine_P6_048.jpg
+train,genuine,Product6,genuine_Product6_012.jpg,genuine_P6_026.jpg
+train,genuine,Product6,genuine_Product6_013.jpg,genuine_P6_011.jpg
+train,genuine,Product6,genuine_Product6_014.jpg,genuine_P6_022.jpg
+train,genuine,Product6,genuine_Product6_015.jpg,genuine_P6_044.avif
+train,genuine,Product6,genuine_Product6_016.jpg,genuine_P6_060.jpg
+train,genuine,Product6,genuine_Product6_017.jpg,genuine_P6_046.jpg
+train,genuine,Product6,genuine_Product6_018.jpg,genuine_P6_035.jpg
+train,genuine,Product6,genuine_Product6_019.jpg,genuine_P6_054.jpg
+train,genuine,Product6,genuine_Product6_020.jpg,genuine_P6_027.jpg
+train,genuine,Product6,genuine_Product6_021.jpg,genuine_P6_057.jpg
+train,genuine,Product6,genuine_Product6_022.jpg,genuine_P6_017.jpg
+train,genuine,Product6,genuine_Product6_023.jpg,genuine_P6_050.jpg
+train,genuine,Product6,genuine_Product6_024.jpg,genuine_P6_023.jpg
+train,genuine,Product6,genuine_Product6_025.jpg,genuine_P6_040.jpg
+train,genuine,Product6,genuine_Product6_026.jpg,genuine_P6_013.jpg
+train,genuine,Product6,genuine_Product6_027.jpg,genuine_P6_018.jpg
+train,genuine,Product6,genuine_Product6_028.jpg,genuine_P6_004.avif
+train,genuine,Product6,genuine_Product6_029.jpg,genuine_P6_033.jpg
+train,genuine,Product6,genuine_Product6_030.jpg,genuine_P6_012.jpg
+train,genuine,Product6,genuine_Product6_031.jpg,genuine_P6_036.jpg
+train,genuine,Product6,genuine_Product6_032.jpg,genuine_P6_002.avif
+train,genuine,Product6,genuine_Product6_033.jpg,genuine_P6_008.jpg
+train,genuine,Product6,genuine_Product6_034.jpg,genuine_P6_019.jpg
+train,genuine,Product6,genuine_Product6_035.jpg,genuine_P6_039.jpg
+train,genuine,Product6,genuine_Product6_036.jpg,genuine_P6_009.jpg
+train,genuine,Product6,genuine_Product6_037.jpg,genuine_P6_034.jpg
+train,genuine,Product6,genuine_Product6_038.jpg,genuine_P6_031.jpg
+train,genuine,Product6,genuine_Product6_039.jpg,genuine_P6_049.jpg
+train,genuine,Product6,genuine_Product6_040.jpg,genuine_P6_029.jpg
+train,genuine,Product6,genuine_Product6_041.jpg,genuine_P6_042.avif
+train,genuine,Product6,genuine_Product6_042.jpg,genuine_P6_038.jpg
+train,genuine,Product6,genuine_Product6_043.jpg,genuine_P6_006.jpg
+train,genuine,Product6,genuine_Product6_044.jpg,genuine_P6_010.jpg
+train,genuine,Product6,genuine_Product6_045.jpg,genuine_P6_015.jpg
+train,genuine,Product6,genuine_Product6_046.jpg,genuine_P6_007.jpg
+train,genuine,Product7,genuine_Product7_001.jpg,genuine_P7_036.jpg
+train,genuine,Product7,genuine_Product7_002.jpg,genuine_P7_003.jpg
+train,genuine,Product7,genuine_Product7_003.jpg,genuine_P7_058.jpg
+train,genuine,Product7,genuine_Product7_004.jpg,genuine_P7_006.jpg
+train,genuine,Product7,genuine_Product7_005.jpg,genuine_P7_041.jpg
+train,genuine,Product7,genuine_Product7_006.jpg,genuine_P7_019.jpg
+train,genuine,Product7,genuine_Product7_007.jpg,genuine_P7_002.jpg
+train,genuine,Product7,genuine_Product7_008.jpg,genuine_P7_053.webp
+train,genuine,Product7,genuine_Product7_009.jpg,genuine_P7_059.jpg
+train,genuine,Product7,genuine_Product7_010.jpg,genuine_P7_040.jpg
+train,genuine,Product7,genuine_Product7_011.jpg,genuine_P7_026.jpg
+train,genuine,Product7,genuine_Product7_012.jpg,genuine_P7_056.jpg
+train,genuine,Product7,genuine_Product7_013.jpg,genuine_P7_013.jpg
+train,genuine,Product7,genuine_Product7_014.jpg,genuine_P7_048.webp
+train,genuine,Product7,genuine_Product7_015.jpg,genuine_P7_055.jpg
+train,genuine,Product7,genuine_Product7_016.jpg,genuine_P7_032.jpg
+train,genuine,Product7,genuine_Product7_017.jpg,genuine_P7_007.jpg
+train,genuine,Product7,genuine_Product7_018.jpg,genuine_P7_022.jpg
+train,genuine,Product7,genuine_Product7_019.jpg,genuine_P7_034.jpg
+train,genuine,Product7,genuine_Product7_020.jpg,genuine_P7_042.jpg
+train,genuine,Product7,genuine_Product7_021.jpg,genuine_P7_027.jpg
+train,genuine,Product7,genuine_Product7_022.jpg,genuine_P7_004.jpg
+train,genuine,Product7,genuine_Product7_023.jpg,genuine_P7_023.jpg
+train,genuine,Product7,genuine_Product7_024.jpg,genuine_P7_015.jpg
+train,genuine,Product7,genuine_Product7_025.jpg,genuine_P7_033.jpg
+train,genuine,Product7,genuine_Product7_026.jpg,genuine_P7_060.jpg
+train,genuine,Product7,genuine_Product7_027.jpg,genuine_P7_052.webp
+train,genuine,Product7,genuine_Product7_028.jpg,genuine_P7_047.webp
+train,genuine,Product7,genuine_Product7_029.jpg,genuine_P7_024.jpg
+train,genuine,Product7,genuine_Product7_030.jpg,genuine_P7_045.jpg
+train,genuine,Product7,genuine_Product7_031.jpg,genuine_P7_009.jpg
+train,genuine,Product7,genuine_Product7_032.jpg,genuine_P7_057.jpg
+train,genuine,Product7,genuine_Product7_033.jpg,genuine_P7_020.jpg
+train,genuine,Product7,genuine_Product7_034.jpg,genuine_P7_011.jpg
+train,genuine,Product7,genuine_Product7_035.jpg,genuine_P7_054.webp
+train,genuine,Product7,genuine_Product7_036.jpg,genuine_P7_001.jpg
+train,genuine,Product7,genuine_Product7_037.jpg,genuine_P7_029.jpg
+train,genuine,Product7,genuine_Product7_038.jpg,genuine_P7_018.jpg
+train,genuine,Product7,genuine_Product7_039.jpg,genuine_P7_021.jpg
+train,genuine,Product7,genuine_Product7_040.jpg,genuine_P7_049.webp
+train,genuine,Product7,genuine_Product7_041.jpg,genuine_P7_037.jpg
+train,genuine,Product7,genuine_Product7_042.jpg,genuine_P7_012.jpg
+train,genuine,Product7,genuine_Product7_043.jpg,genuine_P7_044.jpg
+train,genuine,Product7,genuine_Product7_044.jpg,genuine_P7_017.jpg
+train,genuine,Product7,genuine_Product7_045.jpg,genuine_P7_031.jpg
+train,genuine,Product7,genuine_Product7_046.jpg,genuine_P7_028.jpg
+train,genuine,Product8,genuine_Product8_001.jpg,genuine_P8_025.webp
+train,genuine,Product8,genuine_Product8_002.jpg,genuine_P8_007.jpg
+train,genuine,Product8,genuine_Product8_003.jpg,genuine_P8_005.jpg
+train,genuine,Product8,genuine_Product8_004.jpg,genuine_P8_039.jpg
+train,genuine,Product8,genuine_Product8_005.jpg,genuine_P8_016.jpg
+train,genuine,Product8,genuine_Product8_006.jpg,genuine_P8_002.jpg
+train,genuine,Product8,genuine_Product8_007.jpg,genuine_P8_058.jpg
+train,genuine,Product8,genuine_Product8_008.jpg,genuine_P8_012.webp
+train,genuine,Product8,genuine_Product8_009.jpg,genuine_P8_006.jpg
+train,genuine,Product8,genuine_Product8_010.jpg,genuine_P8_048.webp
+train,genuine,Product8,genuine_Product8_011.jpg,genuine_P8_022.webp
+train,genuine,Product8,genuine_Product8_012.jpg,genuine_P8_047.webp
+train,genuine,Product8,genuine_Product8_013.jpg,genuine_P8_019.webp
+train,genuine,Product8,genuine_Product8_014.jpg,genuine_P8_003.jpg
+train,genuine,Product8,genuine_Product8_015.jpg,genuine_P8_024.jpg
+train,genuine,Product8,genuine_Product8_016.jpg,genuine_P8_057.avif
+train,genuine,Product8,genuine_Product8_017.jpg,genuine_P8_052.webp
+train,genuine,Product8,genuine_Product8_018.jpg,genuine_P8_031.webp
+train,genuine,Product8,genuine_Product8_019.jpg,genuine_P8_008.jpg
+train,genuine,Product8,genuine_Product8_020.jpg,genuine_P8_036.jpg
+train,genuine,Product8,genuine_Product8_021.jpg,genuine_P8_029.png
+train,genuine,Product8,genuine_Product8_022.jpg,genuine_P8_051.webp
+train,genuine,Product8,genuine_Product8_023.jpg,genuine_P8_056.avif
+train,genuine,Product8,genuine_Product8_024.jpg,genuine_P8_053.webp
+train,genuine,Product8,genuine_Product8_025.jpg,genuine_P8_013.jpg
+train,genuine,Product8,genuine_Product8_026.jpg,genuine_P8_049.webp
+train,genuine,Product8,genuine_Product8_027.jpg,genuine_P8_017.webp
+train,genuine,Product8,genuine_Product8_028.jpg,genuine_P8_001.jpg
+train,genuine,Product8,genuine_Product8_029.jpg,genuine_P8_034.webp
+train,genuine,Product8,genuine_Product8_030.jpg,genuine_P8_040.jpg
+train,genuine,Product8,genuine_Product8_031.jpg,genuine_P8_009.jpg
+train,genuine,Product8,genuine_Product8_032.jpg,genuine_P8_010.jpg
+train,genuine,Product8,genuine_Product8_033.jpg,genuine_P8_046.jpg
+train,genuine,Product8,genuine_Product8_034.jpg,genuine_P8_004.jpg
+train,genuine,Product8,genuine_Product8_035.jpg,genuine_P8_050.webp
+train,genuine,Product8,genuine_Product8_036.jpg,genuine_P8_026.jpg
+train,genuine,Product8,genuine_Product8_037.jpg,genuine_P8_020.jpg
+train,genuine,Product8,genuine_Product8_038.jpg,genuine_P8_042.jpg
+train,genuine,Product8,genuine_Product8_039.jpg,genuine_P8_044.jpg
+train,genuine,Product8,genuine_Product8_040.jpg,genuine_P8_032.jpg
+train,genuine,Product8,genuine_Product8_041.jpg,genuine_P8_054.webp
+train,genuine,Product9,genuine_Product9_001.jpg,genuine_P9_010.jpg
+train,genuine,Product9,genuine_Product9_002.jpg,genuine_P9_048.jpg
+train,genuine,Product9,genuine_Product9_003.jpg,genuine_P9_007.jpg
+train,genuine,Product9,genuine_Product9_004.jpg,genuine_P9_012.jpg
+train,genuine,Product9,genuine_Product9_005.jpg,genuine_P9_002.jpg
+train,genuine,Product9,genuine_Product9_006.jpg,genuine_P9_041.jpg
+train,genuine,Product9,genuine_Product9_007.jpg,genuine_P9_046.jpg
+train,genuine,Product9,genuine_Product9_008.jpg,genuine_P9_004.jpg
+train,genuine,Product9,genuine_Product9_009.jpg,genuine_P9_050.jpg
+train,genuine,Product9,genuine_Product9_010.jpg,genuine_P9_015.jpg
+train,genuine,Product9,genuine_Product9_011.jpg,genuine_P9_060.jpg
+train,genuine,Product9,genuine_Product9_012.jpg,genuine_P9_026.jpg
+train,genuine,Product9,genuine_Product9_013.jpg,genuine_P9_037.jpg
+train,genuine,Product9,genuine_Product9_014.jpg,genuine_P9_027.jpg
+train,genuine,Product9,genuine_Product9_015.jpg,genuine_P9_054.jpg
+train,genuine,Product9,genuine_Product9_016.jpg,genuine_P9_013.jpg
+train,genuine,Product9,genuine_Product9_017.jpg,genuine_P9_031.jpg
+train,genuine,Product9,genuine_Product9_018.jpg,genuine_P9_023.jpg
+train,genuine,Product9,genuine_Product9_019.jpg,genuine_P9_018.jpg
+train,genuine,Product9,genuine_Product9_020.jpg,genuine_P9_009.jpg
+train,genuine,Product9,genuine_Product9_021.jpg,genuine_P9_024.jpg
+train,genuine,Product9,genuine_Product9_022.jpg,genuine_P9_032.jpg
+train,genuine,Product9,genuine_Product9_023.jpg,genuine_P9_014.jpg
+train,genuine,Product9,genuine_Product9_024.jpg,genuine_P9_043.jpg
+train,genuine,Product9,genuine_Product9_025.jpg,genuine_P9_058.jpg
+train,genuine,Product9,genuine_Product9_026.jpg,genuine_P9_034.jpg
+train,genuine,Product9,genuine_Product9_027.jpg,genuine_P9_033.jpg
+train,genuine,Product9,genuine_Product9_028.jpg,genuine_P9_047.jpg
+train,genuine,Product9,genuine_Product9_029.jpg,genuine_P9_001.jpg
+train,genuine,Product9,genuine_Product9_030.jpg,genuine_P9_035.jpg
+train,genuine,Product9,genuine_Product9_031.jpg,genuine_P9_042.jpg
+train,genuine,Product9,genuine_Product9_032.jpg,genuine_P9_056.jpg
+train,genuine,Product9,genuine_Product9_033.jpg,genuine_P9_008.jpg
+train,genuine,Product9,genuine_Product9_034.jpg,genuine_P9_038.jpg
+train,genuine,Product9,genuine_Product9_035.jpg,genuine_P9_029.jpg
+train,genuine,Product9,genuine_Product9_036.jpg,genuine_P9_006.jpg
+train,genuine,Product9,genuine_Product9_037.jpg,genuine_P9_030.jpg
+train,genuine,Product9,genuine_Product9_038.jpg,genuine_P9_003.jpg
+train,genuine,Product9,genuine_Product9_039.jpg,genuine_P9_059.jpg
+train,genuine,Product9,genuine_Product9_040.jpg,genuine_P9_021.jpg
+train,genuine,Product9,genuine_Product9_041.jpg,genuine_P9_040.jpg
+train,genuine,Product9,genuine_Product9_042.jpg,genuine_P9_016.jpg
+train,genuine,Product9,genuine_Product9_043.jpg,genuine_P9_055.jpg
+train,genuine,Product9,genuine_Product9_044.jpg,genuine_P9_019.jpg
+val,fake,Product1,fake_Product1_001.jpg,c8d7fe94-27ab-4138-9f7f-0fd5df880291.webp
+val,fake,Product1,fake_Product1_002.jpg,26a073ef-3b76-42a9-9406-4ecb6243cbac.webp
+val,fake,Product1,fake_Product1_003.jpg,Screenshot 2026-11-27 195415.png
+val,fake,Product1,fake_Product1_004.jpg,Screenshot 2026-11-27 194637.png
+val,fake,Product1,fake_Product1_005.jpg,e3a641b3-32bb-484d-bbbf-86507cf998f7.webp
+val,fake,Product1,fake_Product1_006.jpg,Mamaearth Rice Face Wash Back Label.png
+val,fake,Product1,fake_Product1_007.jpg,Screenshot 2026-11-27 195722.png
+val,fake,Product2,fake_Product2_001.jpg,c3629a71-ec05-4ca0-8cd9-1c4afb234861.webp
+val,fake,Product2,fake_Product2_002.jpg,be734969-2b32-42c7-af7b-3226651721f7.webp
+val,fake,Product2,fake_Product2_003.jpg,4368d7fd-d8c8-470d-add0-9936cdff6fd7.webp
+val,fake,Product2,fake_Product2_004.jpg,91ac7017-a0e3-4ff5-afd5-143586908579.webp
+val,fake,Product2,fake_Product2_005.jpg,dd153895-aa0b-4f8e-85ba-dac87c26c622.webp
+val,fake,Product2,fake_Product2_006.jpg,Screenshot 2026-11-27 215752.png
+val,fake,Product2,fake_Product2_007.jpg,Screenshot 2026-11-27 215719.png
+val,fake,Product3,fake_Product3_001.jpg,0564810b-cdd3-4fbd-9deb-b78f1e247e67.webp
+val,fake,Product3,fake_Product3_002.jpg,Screenshot 2026-11-28 102434.png
+val,fake,Product3,fake_Product3_003.jpg,6ebe9e19-067c-4a0a-81b2-def6e0f0623e.png
+val,fake,Product3,fake_Product3_004.jpg,834bf17a-7442-4407-b722-61d69b3ed025.webp
+val,fake,Product3,fake_Product3_005.jpg,Screenshot 2026-11-28 101607.png
+val,fake,Product3,fake_Product3_006.jpg,8b5a0fc2-8a67-4abc-9c16-6260d29e5bd4.webp
+val,fake,Product3,fake_Product3_007.jpg,a4fabdbc-ab74-418c-b87b-a4ad0a4ffb21.webp
+val,fake,Product4,fake_Product4_001.jpg,img133_fake_mfg_date.jpg
+val,fake,Product4,fake_Product4_002.jpg,img031_fake_cap.jpg
+val,fake,Product4,fake_Product4_003.jpg,img102_fake_qr.jpg
+val,fake,Product4,fake_Product4_004.jpg,WhatsApp Image 2026-11-23 at 2.14.58 PM.jpeg
+val,fake,Product4,fake_Product4_005.jpg,WhatsApp Image 2026-11-23 at 2.15.22 PM11.jpeg
+val,fake,Product4,fake_Product4_006.jpg,img047_fake_cap.jpg
+val,fake,Product4,fake_Product4_007.jpg,img035_fake_cap.jpg
+val,fake,Product5,fake_Product5_001.jpg,WhatsApp Image 2026-11-23 at 2.15.35 PM.jpeg
+val,fake,Product5,fake_Product5_002.jpg,WhatsApp Image 2026-11-23 at 2.15.27 PM.jpeg
+val,fake,Product5,fake_Product5_003.jpg,Screenshot 2026-11-28 114259.png
+val,fake,Product5,fake_Product5_004.jpg,WhatsApp Image 2026-11-23 at 2.15.30 PM1.jpeg
+val,fake,Product5,fake_Product5_005.jpg,22.jpeg
+val,fake,Product5,fake_Product5_006.jpg,WhatsApp Image 2026-11-23 at 2.15.23 PM.jpeg
+val,fake,Product5,fake_Product5_007.jpg,67.jpeg
+val,fake,Product6,fake_Product6_001.jpg,WhatsApp Image 2026-11-23 at 3.29.27 PM.jpeg
+val,fake,Product6,fake_Product6_002.jpg,Screenshot 2026-11-28 110324.png
+val,fake,Product6,fake_Product6_003.jpg,Screenshot 2026-11-28 111924.png
+val,fake,Product6,fake_Product6_004.jpg,0d53fa40-c170-4c31-88f4-cd6fafa9fa04.webp
+val,fake,Product6,fake_Product6_005.jpg,WhatsApp Image 2026-11-23 at 3.29.35 PM1.jpeg
+val,fake,Product6,fake_Product6_006.jpg,a8775f75-0abb-4145-add9-7b72ba3f1d2d.webp
+val,fake,Product6,fake_Product6_007.jpg,Screenshot 2026-11-28 111514.png
+val,fake,Product7,fake_Product7_001.jpg,WhatsApp Image 2026-11-27 at 2.30.21 PM (1).jpeg
+val,fake,Product7,fake_Product7_002.jpg,40390bb1-2c92-46fb-b6a9-063dcef9083b.webp
+val,fake,Product7,fake_Product7_003.jpg,dcd5664c-6720-4f14-ae1e-d5a4be28f024.png
+val,fake,Product7,fake_Product7_004.jpg,12e5259d-e82a-49c2-9c2c-90bd8d38f2b1.webp
+val,fake,Product7,fake_Product7_005.jpg,0c45a0fe-3300-4652-9f8f-1eb2e198cf76.webp
+val,fake,Product7,fake_Product7_006.jpg,WhatsApp Image 2026-11-27 at 2.53.55 PM (2).jpeg
+val,fake,Product7,fake_Product7_007.jpg,WhatsApp Image 2026-11-27 at 2.30.21 PM.jpeg
+val,fake,Product8,fake_Product8_001.jpg,212bedc0-6fc4-4846-8003-9e5b467d23a7.webp
+val,fake,Product8,fake_Product8_002.jpg,5388d153-b0f7-4180-9408-8aa665d1f8f0.webp
+val,fake,Product8,fake_Product8_003.jpg,WhatsApp Image 2026-11-27 at 12.40.18 PM (1).jpeg
+val,fake,Product8,fake_Product8_004.jpg,WhatsApp Image 2026-11-27 at 12.40.23 PM.jpeg
+val,fake,Product8,fake_Product8_005.jpg,a76361e5-0c75-4c06-b169-bd2e5715295a.webp
+val,fake,Product8,fake_Product8_006.jpg,79011747-e8cd-49ef-b1df-768ff69f1d17.webp
+val,fake,Product8,fake_Product8_007.jpg,WhatsApp Image 2026-11-27 at 12.40.18 PM.jpeg
+val,fake,Product9,fake_Product9_001.jpg,WhatsApp Image 2026-11-23 at 3.21.43 PM.jpeg
+val,fake,Product9,fake_Product9_002.jpg,WhatsApp Image 2026-11-23 at 3.21.51 PM.jpeg
+val,fake,Product9,fake_Product9_003.jpg,WhatsApp Image 2026-11-23 at 3.21.35 PM (1).jpeg
+val,fake,Product9,fake_Product9_004.jpg,WhatsApp Image 2026-11-23 at 3.21.34 PM (1).jpeg
+val,fake,Product9,fake_Product9_005.jpg,WhatsApp Image 2026-11-23 at 3.21.29 PM (2).jpeg
+val,fake,Product9,fake_Product9_006.jpg,WhatsApp Image 2026-11-23 at 3.21.29 PM.jpeg
+val,fake,Product9,fake_Product9_007.jpg,WhatsApp Image 2026-11-23 at 3.21.52 PM.jpeg
+val,genuine,Product1,genuine_Product1_001.jpg,genuine_P1_023.jpg
+val,genuine,Product1,genuine_Product1_002.jpg,genuine_P1_010.avif
+val,genuine,Product1,genuine_Product1_003.jpg,genuine_P1_014.jpg
+val,genuine,Product1,genuine_Product1_004.jpg,genuine_P1_049.webp
+val,genuine,Product1,genuine_Product1_005.jpg,genuine_P1_031.webp
+val,genuine,Product1,genuine_Product1_006.jpg,genuine_P1_057.webp
+val,genuine,Product1,genuine_Product1_007.jpg,genuine_P1_038.jpg
+val,genuine,Product2,genuine_Product2_001.jpg,genuine_P2_023.jpg
+val,genuine,Product2,genuine_Product2_002.jpg,genuine_P2_016.jpg
+val,genuine,Product2,genuine_Product2_003.jpg,genuine_P2_005.jpg
+val,genuine,Product2,genuine_Product2_004.jpg,genuine_P2_008.jpeg
+val,genuine,Product2,genuine_Product2_005.jpg,genuine_P2_037.webp
+val,genuine,Product2,genuine_Product2_006.jpg,genuine_P2_044.png
+val,genuine,Product2,genuine_Product2_007.jpg,genuine_P2_056.jpeg
+val,genuine,Product3,genuine_Product3_001.jpg,genuine_P3_002.jpg
+val,genuine,Product3,genuine_Product3_002.jpg,genuine_P3_052.jpg
+val,genuine,Product3,genuine_Product3_003.jpg,genuine_P3_034.jpg
+val,genuine,Product3,genuine_Product3_004.jpg,genuine_P3_020.jpg
+val,genuine,Product3,genuine_Product3_005.jpg,genuine_P3_043.avif
+val,genuine,Product3,genuine_Product3_006.jpg,genuine_P3_016.jpg
+val,genuine,Product3,genuine_Product3_007.jpg,genuine_P3_027.jpg
+val,genuine,Product4,genuine_Product4_001.jpg,genuine_P4_008.jpg
+val,genuine,Product4,genuine_Product4_002.jpg,genuine_P4_013.jpg
+val,genuine,Product4,genuine_Product4_003.jpg,genuine_P4_028.jpg
+val,genuine,Product4,genuine_Product4_004.jpg,genuine_P4_044.jpg
+val,genuine,Product4,genuine_Product4_005.jpg,genuine_P4_015.jpg
+val,genuine,Product4,genuine_Product4_006.jpg,genuine_P4_034.jpg
+val,genuine,Product4,genuine_Product4_007.jpg,genuine_P4_019.jpg
+val,genuine,Product5,genuine_Product5_001.jpg,genuine_P5_042.jpg
+val,genuine,Product5,genuine_Product5_002.jpg,genuine_P5_016.jpg
+val,genuine,Product5,genuine_Product5_003.jpg,genuine_P5_050.jpg
+val,genuine,Product5,genuine_Product5_004.jpg,genuine_P5_008.jpg
+val,genuine,Product5,genuine_Product5_005.jpg,genuine_P5_009.jpg
+val,genuine,Product5,genuine_Product5_006.jpg,genuine_P5_043.jpg
+val,genuine,Product5,genuine_Product5_007.jpg,genuine_P5_047.jpg
+val,genuine,Product6,genuine_Product6_001.jpg,genuine_P6_024.jpg
+val,genuine,Product6,genuine_Product6_002.jpg,genuine_P6_052.jpg
+val,genuine,Product6,genuine_Product6_003.jpg,genuine_P6_053.jpg
+val,genuine,Product6,genuine_Product6_004.jpg,genuine_P6_059.jpg
+val,genuine,Product6,genuine_Product6_005.jpg,genuine_P6_001.jpg
+val,genuine,Product6,genuine_Product6_006.jpg,genuine_P6_016.jpg
+val,genuine,Product6,genuine_Product6_007.jpg,genuine_P6_025.jpg
+val,genuine,Product7,genuine_Product7_001.jpg,genuine_P7_005.jpg
+val,genuine,Product7,genuine_Product7_002.jpg,genuine_P7_008.jpg
+val,genuine,Product7,genuine_Product7_003.jpg,genuine_P7_051.webp
+val,genuine,Product7,genuine_Product7_004.jpg,genuine_P7_010.jpg
+val,genuine,Product7,genuine_Product7_005.jpg,genuine_P7_030.jpg
+val,genuine,Product7,genuine_Product7_006.jpg,genuine_P7_043.jpg
+val,genuine,Product7,genuine_Product7_007.jpg,genuine_P7_050.jpg
+val,genuine,Product8,genuine_Product8_001.jpg,genuine_P8_041.jpg
+val,genuine,Product8,genuine_Product8_002.jpg,genuine_P8_028.png
+val,genuine,Product8,genuine_Product8_003.jpg,genuine_P8_021.jpg
+val,genuine,Product8,genuine_Product8_004.jpg,genuine_P8_027.webp
+val,genuine,Product8,genuine_Product8_005.jpg,genuine_P8_055.avif
+val,genuine,Product8,genuine_Product8_006.jpg,genuine_P8_038.jpg
+val,genuine,Product8,genuine_Product8_007.jpg,genuine_P8_018.webp
+val,genuine,Product9,genuine_Product9_001.jpg,genuine_P9_020.jpg
+val,genuine,Product9,genuine_Product9_002.jpg,genuine_P9_039.jpg
+val,genuine,Product9,genuine_Product9_003.jpg,genuine_P9_022.jpg
+val,genuine,Product9,genuine_Product9_004.jpg,genuine_P9_005.jpg
+val,genuine,Product9,genuine_Product9_005.jpg,genuine_P9_011.jpg
+val,genuine,Product9,genuine_Product9_006.jpg,genuine_P9_051.jpg
+val,genuine,Product9,genuine_Product9_007.jpg,genuine_P9_028.jpg
