@@ -1,9 +1,11 @@
 """AuthentiScan FastAPI backend.  Run: uvicorn main:app --reload"""
+from auth_fix import create_access_token, get_current_user
 try:
     from dotenv import load_dotenv
     load_dotenv()          # reads the .env file next to main.py
 except ImportError:
     pass
+from auth_fix import create_access_token, get_current_user
 import json, os, shutil, tempfile
 from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
@@ -31,12 +33,41 @@ app.add_middleware(CORSMiddleware, allow_origins=[o.strip() for o in os.getenv("
                    allow_methods=["*"], allow_headers=["*"])
 
 
+# ---------- QR / barcode helpers ----------
+def is_gtin_shape(code):
+    """Normal product barcodes (EAN/UPC) are 8, 12, 13 or 14 digits and are the same on every unit."""
+    return bool(code) and code.isdigit() and len(code) in (8, 12, 13, 14)
+
+
+def ensure_qr_tables():
+    """Creates the duplicate-scan log if it is missing (the product catalog itself is read-only)."""
+    try:
+        db.execute("""CREATE TABLE IF NOT EXISTS code_scans (
+                          id INTEGER PRIMARY KEY AUTOINCREMENT,
+                          code TEXT NOT NULL,
+                          client_id TEXT,
+                          created_at TEXT DEFAULT CURRENT_TIMESTAMP)""")
+    except Exception as e:
+        print("QR table check skipped:", repr(e))
+
+
+ensure_qr_tables()
+
+
+# Load the OCR model once at startup so the first upload is not slow
+try:
+    import ocr_extract
+    ocr_extract.get_ocr()
+except Exception as e:
+    print("OCR warm-up skipped:", repr(e))
+
+
 def run_ocr(paths, record):
-    """Runs PaddleOCR on the photos."""
+    """Runs OCR on the photos."""
     try:
         print("\n========== OCR START ==========")
         print("Record:", record)
-        print("Images:", paths)
+        # print("Images:", paths)
 
         import ocr_extract
 
@@ -47,7 +78,7 @@ def run_ocr(paths, record):
         if record is None:
             print("No trusted record found. Running OCR extraction only...")
 
-            lines = [ln for p in paths for ln in ocr_extract.read_text(ocr_extract.preprocess(p))]
+            lines = [ln for p in paths for ln in ocr_extract.lines_for(p)]
 
             print("OCR Lines:", lines)
 
@@ -65,17 +96,26 @@ def run_ocr(paths, record):
                 "text": [t for t, _ in lines][:15]
             }
 
-        rec = {
-            "brand": record["brand"],
-            "batch": None,
-            "exp": None
-        }
+        rec = dict(record)
 
         results = [ocr_extract.verify_image(p, brands, rec) for p in paths]
 
-        print("OCR Results:", results)
+        for i, r in enumerate(results):
+            print(f"Image {i}: score={r['ocr_match_score']} checks={r['checks']} extracted_brand={r['extracted']['brand']}")
 
         best = max(results, key=lambda r: r["ocr_match_score"])
+
+        ex_best = best["extracted"]
+        for r in results:
+            for k, v in r["extracted"].items():
+                if v and not ex_best.get(k):
+                    ex_best[k] = v
+        best["checks"]["batch"] = ex_best["batch"] is not None
+        best["reasons"] = [
+            x for x in best["reasons"]
+            if not (ex_best["batch"] and "Batch" in x)
+            and not (ex_best["mfg"] and ex_best["exp"] and "date" in x)
+        ]
 
         print("Best OCR Score:", best["ocr_match_score"])
         print("Best OCR Reasons:", best["reasons"])
@@ -102,9 +142,10 @@ def run_ocr(paths, record):
         return None, [], {"error": f"{type(e).__name__}: {str(e)[:160]}"}
 
 
+
 @app.get("/health")
 def health(deep: bool = False):
-    """Shows what is connected. Open /health in the browser; /health?deep=true also loads the PaddleOCR models."""
+    """Shows what is connected. Open /health in the browser; /health?deep=true also loads the OCR models."""
     out = {"status": "ok", "cnn_model_loaded": os.path.exists(cnn_module.MODEL_PATH),
            "security": {"jwt_secret_changed": auth.SECRET != "dev-secret-change-me", "admin_emails_set": bool(auth.ADMIN_EMAILS)}}
     try:
@@ -154,32 +195,52 @@ async def verify(request: Request, images: list[UploadFile] = File(...), barcode
         # 1. QR / barcode
         code = (barcode or "").strip()
         if not code:
+            # read every photo (the code may be on any of them)
+            all_codes = []
             for p in paths:
-                found = barcode_module.decode_codes(p)
-                if found:
-                    code = found[0]["value"]
-                    break
-        gtin_ok = barcode_module.valid_gtin(code) if code else None
+                all_codes += [c["value"] for c in barcode_module.decode_codes(p)]
+            # prefer a valid product barcode for the database lookup; otherwise use the first code (e.g. a QR)
+            code = next(
+                (c for c in all_codes if is_gtin_shape(c) and barcode_module.valid_gtin(c)),
+                all_codes[0] if all_codes else ""
+            )
+        # QR / serial codes are unique per item; EAN/UPC barcodes are the same on every unit
+        serialized = bool(code) and not is_gtin_shape(code)
+        # only EAN/UPC codes have a checksum to validate (a QR code is not a GTIN)
+        gtin_ok = barcode_module.valid_gtin(code) if is_gtin_shape(code) else None
         code_score = None if gtin_ok is None else (1.0 if gtin_ok else 0.0)
 
         # 2. Database comparison
         record = None
+        import ocr_extract
+        db_score = 1.0 if record else 0.0
 
-        # Barcode search
+        # Barcode search: trusted barcodes of a product, then the barcode of a specific pack size (variant)
         if code:
-            record = db.query("""
-                SELECT
-                    id,
-                    code,
-                    brand,
-                    name,
-                    category,
-                    pack_size,
-                    manufacturer
-                FROM products
-                WHERE code=%s
-                LIMIT 1
-            """, (code,), one=True)
+            try:
+                record = db.query("""
+                    SELECT p.id, p.code, p.brand, p.name, p.category, p.pack_size, p.manufacturer
+                    FROM product_barcodes b JOIN products p ON p.id = b.product_id
+                    WHERE b.barcode = %s AND b.status IN ('genuine_single','genuine_repeated','both')
+                    LIMIT 1
+                """, (code,), one=True)
+                variant = db.query("""
+                    SELECT v.pack_size AS pack_size FROM product_variants v
+                    WHERE v.barcode = %s LIMIT 1
+                """, (code,), one=True)
+                if record and variant and variant["pack_size"]:
+                    record = dict(record)
+                    record["pack_size"] = variant["pack_size"]       # exact pack size of this barcode
+                if record is None and variant is not None:
+                    record = db.query("""
+                        SELECT p.id, p.code, p.brand, p.name, p.category, v.pack_size AS pack_size, p.manufacturer
+                        FROM product_variants v JOIN products p ON p.code = v.product_code
+                        WHERE v.barcode = %s LIMIT 1
+                    """, (code,), one=True)
+            except Exception as e:
+                print("Barcode lookup skipped:", repr(e))
+            if record:
+                matched_by = "barcode"
 
         # OCR fallback search
         if record is None:
@@ -192,7 +253,7 @@ async def verify(request: Request, images: list[UploadFile] = File(...), barcode
 
             lines = []
             for p in paths:
-                lines.extend(ocr_extract.read_text(ocr_extract.preprocess(p)))
+                lines.extend(ocr_extract.lines_for(p))
 
             extracted = ocr_extract.extract_fields(lines, brands)
             if extracted["brand"]:
@@ -205,24 +266,33 @@ async def verify(request: Request, images: list[UploadFile] = File(...), barcode
                     print("OCR Brand:", extracted["brand"])
                     print("Matched Brand:", matched_brand)
 
-                    record = db.query("""
-                        SELECT
-                            id,
-                            code,
-                            brand,
-                            name,
-                            category,
-                            pack_size,
-                            manufacturer
+                    candidates = db.query("""
+                        SELECT id, code, brand, name, category, pack_size, manufacturer
                         FROM products
                         WHERE LOWER(brand)=LOWER(%s)
-                        LIMIT 1
-                    """, (matched_brand,), one=True)
+                    """, (matched_brand,))
+                    if candidates:
+                        record = max(
+                            candidates,
+                            key=lambda c: ocr_extract.word_coverage(c["name"], lines) or 0
+                        )
+                        matched_by = "ocr"
+                        product_cov = ocr_extract.word_coverage(record["name"], lines) or 0
 
-        db_score = 1.0 if record else 0.0
-        # 3. Duplicate QR detection
+        if record is None:
+            db_score = 0.0
+        elif matched_by == "barcode":
+            db_score = 1.0
+        else:
+            db_score = round(0.5 + 0.5 * (product_cov or 0), 2)
+
+        # QR codes have no checksum, so score them by whether the value is registered
+        if serialized:
+            code_score = 1.0 if (record is not None and matched_by == "barcode") else 0.5
+
+        # 3. Duplicate QR detection (only for QR / serial codes, never for normal EAN/UPC barcodes)
         dup_flagged, dup_score = False, None
-        if code:
+        if code and serialized:
             client = request.client.host if request.client else "unknown"
             db.execute("INSERT INTO code_scans (code, client_id) VALUES (%s, %s)", (code, client))
             st = db.query("SELECT COUNT(*) n, COUNT(DISTINCT client_id) c FROM code_scans WHERE code=%s", (code,), one=True)
@@ -231,6 +301,31 @@ async def verify(request: Request, images: list[UploadFile] = File(...), barcode
 
         # 4. OCR (needs a trusted record to compare with)
         ocr_score, ocr_reasons, ocr_details = run_ocr(paths, record)
+
+        # 4b. Score the barcode by what the database knows about it
+        ocr_reasons = list(ocr_reasons or [])
+        if code and is_gtin_shape(code):
+            try:
+                row = db.query("SELECT status FROM product_barcodes WHERE barcode=%s ORDER BY genuine_images DESC LIMIT 1",
+                               (code,), one=True)
+            except Exception:
+                row = None
+            bc_status = row["status"] if row else None
+            if not barcode_module.valid_gtin(code):
+                code_score = 0.0
+                ocr_reasons.append("The barcode number is not valid (check digit fails).")
+            elif bc_status in ("genuine_single", "genuine_repeated"):
+                code_score = 1.0
+            elif bc_status == "both":
+                code_score = 0.8                      # also seen on fake packs (fakes copy real barcodes)
+                db_score = min(db_score, 0.8)         # a copied barcode should not give a full database match
+            elif bc_status in ("fake_only", "dummy_pattern"):
+                code_score = 0.0
+                ocr_reasons.append("This barcode has only been seen on counterfeit or placeholder packs.")
+            else:
+                code_score = 0.6                      # valid format, but not in the database
+        elif not code:
+            ocr_reasons.append("No barcode could be read from the photos, so the barcode check was skipped.")
 
         # 5. CNN image analysis (None until you train a model)
         # image_score = cnn_module.genuine_probability(paths)
@@ -392,9 +487,9 @@ def list_products(_=Depends(require_admin)):
     return db.query("""
 SELECT
     id,
-    product_code,
+    code AS product_code,
     brand,
-    product_name,
+    name AS product_name,
     category,
     n_genuine_images,
     n_fake_images

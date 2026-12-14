@@ -18,4 +18,8 @@ export default function GoogleSignIn({ onLogin }) {
       onError={() => alert("Google sign-in failed")}
     />
   );
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> e4f4eb8 (Update OCR,barcode verification,database,and frontend)

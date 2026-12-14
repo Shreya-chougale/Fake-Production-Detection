@@ -8,7 +8,7 @@ MIN_COVERAGE = 0.50        # need at least 50% of the weight available to give a
 MSG = {
     "image": "Image analysis found visual differences from genuine packaging or logo.",
     "ocr": "Text on the label (brand, batch or dates) does not match the trusted record.",
-    "code": "The barcode check digit is invalid, so the code may be forged.",
+    "code": "The barcode or QR code could not be confirmed as genuine.",
     "db": "The code was not found in the trusted product database.",
     "dup": "This code has been scanned by many different users, so it may be copied onto fake products.",
 }
@@ -32,7 +32,8 @@ def assess(scores, code_found, record_found, dup_flagged, extra_reasons=None):
         else:
             reasons.append("Too few checks were available for a reliable verdict.")
     elif any(v < HARD_FAIL.get(k, DEFAULT_HARD_FAIL) for k, v in avail.items()):                # one clear failure is enough
-        result, risk = "Potentially Suspicious", max(risk, LOW_RISK_MAX + 1)
+        severe = any(v < 0.2 for v in avail.values())     # a check that failed badly, not just narrowly
+        result, risk = "Potentially Suspicious", max(risk, 60 if severe else LOW_RISK_MAX + 1)
     elif scores.get("image") is None and scores.get("ocr") is None:
         # A valid, registered code alone proves nothing: codes can be copied onto fake packs.
         result, risk = "Unable to Verify", max(risk, 70)
