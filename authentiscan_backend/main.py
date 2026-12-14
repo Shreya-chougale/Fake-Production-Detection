@@ -10,6 +10,9 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 
+import secrets
+from google.oauth2 import id_token
+from google.auth.transport import requests as g_requests
 import auth, barcode_module, cnn_module, db, ratelimit
 from auth import optional_user, require_admin, require_user
 from risk_engine import assess
@@ -230,7 +233,14 @@ async def verify(request: Request, images: list[UploadFile] = File(...), barcode
         ocr_score, ocr_reasons, ocr_details = run_ocr(paths, record)
 
         # 5. CNN image analysis (None until you train a model)
-        image_score = cnn_module.genuine_probability(paths)
+        # image_score = cnn_module.genuine_probability(paths)
+        try:
+            image_score = cnn_module.genuine_probability(paths)
+        except FileNotFoundError:
+            image_score = 0.0
+                # 5. CNN image analysis (None if the model is missing or fails)
+       
+
 
         # 6. Risk score + explainable result
         scores = {"image": image_score, "ocr": ocr_score, "code": code_score, "db": db_score, "dup": dup_score}
@@ -299,6 +309,37 @@ def login(c: Credentials):
     if not u or not auth.check_password(c.password, u["password_hash"]):
         raise HTTPException(401, "Wrong email or password.")
     user = {"id": u["id"], "email": u["email"], "role": u["role"]}
+    return {"token": auth.make_token(user), "user": user}
+
+
+GOOGLE_CLIENT_ID = os.getenv("GOOGLE_CLIENT_ID", "")
+
+
+class GoogleToken(BaseModel):
+    credential: str
+
+
+@app.post("/auth/google", dependencies=[Depends(ratelimit.limit("auth"))])
+def google_login(body: GoogleToken):
+    if not GOOGLE_CLIENT_ID:
+        raise HTTPException(500, "Google sign-in is not configured (GOOGLE_CLIENT_ID missing in .env).")
+    try:
+        info = id_token.verify_oauth2_token(body.credential, g_requests.Request(), GOOGLE_CLIENT_ID, clock_skew_in_seconds=10)
+    except ValueError as e:
+        print("GOOGLE ERROR:", e)
+        raise HTTPException(401, "Invalid Google sign-in. Please try again.")
+        
+    if not info.get("email_verified") or not info.get("email"):
+        raise HTTPException(401, "Your Google email is not verified.")
+    email = info["email"].strip().lower()
+    u = db.query("SELECT * FROM users WHERE email=%s", (email,), one=True)
+    if u:
+        user = {"id": u["id"], "email": u["email"], "role": u["role"]}
+    else:
+        role = "admin" if email in auth.ADMIN_EMAILS else "user"
+        uid = db.execute("INSERT INTO users (email, password_hash, role) VALUES (%s,%s,%s)",
+                         (email, auth.hash_password(secrets.token_urlsafe(32)), role))
+        user = {"id": uid, "email": email, "role": role}
     return {"token": auth.make_token(user), "user": user}
 
 

@@ -7,6 +7,7 @@ import { api, getUser, logout, saveAuth } from "./api.js";
 import { Badge, Button, Card, Input, STATUS, StatusBadge, cn } from "./ui.jsx";
 import { Admin, CameraModal, CountUp, Skeleton, ToastProvider, checkQuality, useToast } from "./extras.jsx";
 import { LANGS, LangCtx, useLang, useT } from "./i18n.js";
+import GoogleSignIn from "./GoogleSignIn.jsx";
 
 ChartJS.register(ArcElement, BarElement, CategoryScale, Filler, Legend, LinearScale, LineElement, PointElement, Tooltip);
 ChartJS.defaults.color = "#94a3b8"; ChartJS.defaults.font.family = "Inter, system-ui, sans-serif";
@@ -74,7 +75,8 @@ function Login({ onAuth }) {
       <label className="mb-1 block text-sm text-white/80">Password</label><Input type="password" required value={pw} onChange={(e) => setPw(e.target.value)} placeholder="At least 6 characters" className="mb-4 border-white/30 bg-white/15 text-white placeholder:text-white/60" />
       {msg && <p className="mb-3 rounded-xl bg-fake/80 px-3 py-2 text-sm">{msg}</p>}
       <Button disabled={busy} className="w-full bg-white text-brand-purple shadow-xl" style={{ backgroundImage: "none" }}>{busy ? "Please wait…" : mode === "login" ? "Log in" : "Create account"}</Button>
-      <button type="button" onClick={() => setMsg("Google sign-in needs OAuth keys and is not enabled in this build.")} className="mt-3 flex w-full items-center justify-center gap-2 rounded-2xl border border-white/30 bg-white/10 py-2.5 font-semibold transition hover:bg-white/20"><svg className="h-5 w-5" viewBox="0 0 24 24"><path fill="#fff" d="M21.35 11.1H12v2.9h5.35c-.5 2.4-2.5 3.6-5.35 3.6a6 6 0 1 1 3.9-10.5l2.1-2.1A9 9 0 1 0 12 21c5 0 9-3.5 9-9 0-.3 0-.6-.05-.9z" /></svg>Continue with Google</button>
+      {/* <button type="button" onClick={() => setMsg("Google sign-in needs OAuth keys and is not enabled in this build.")} className="mt-3 flex w-full items-center justify-center gap-2 rounded-2xl border border-white/30 bg-white/10 py-2.5 font-semibold transition hover:bg-white/20"><svg className="h-5 w-5" viewBox="0 0 24 24"><path fill="#fff" d="M21.35 11.1H12v2.9h5.35c-.5 2.4-2.5 3.6-5.35 3.6a6 6 0 1 1 3.9-10.5l2.1-2.1A9 9 0 1 0 12 21c5 0 9-3.5 9-9 0-.3 0-.6-.05-.9z" /></svg>Continue with Google</button> */}
+      <div className="mt-3 flex justify-center"><GoogleSignIn onLogin={onAuth} /></div>
       <p className="mt-5 text-center text-sm text-white/80">{mode === "login" ? "New here? " : "Already have an account? "}<button type="button" onClick={() => setMode(mode === "login" ? "signup" : "login")} className="font-bold underline">{mode === "login" ? "Sign Up" : "Log in"}</button></p>
     </motion.form></div>);
 }
